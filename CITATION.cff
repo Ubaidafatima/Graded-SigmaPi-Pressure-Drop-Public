@@ -2,13 +2,16 @@ cff-version: 1.2.0
 message: "If you use this software, please cite the software release and its companion manuscript."
 title: "Dimensionally Graded Sigma–Pi Learning for Experimental Pressure Drop Prediction"
 type: software
+version: "1.0.0"
+license: MIT
 authors:
   - family-names: "Fatima"
     given-names: "Ubaida"
-    affiliation: "NED University of Engineering & Technology, Karachi, Pakistan"
+    affiliation: "Department of Mathematics, NED University of Engineering & Technology, Karachi, Pakistan"
   - family-names: "Shaska"
     given-names: "Tanush"
-    affiliation: "Oakland University, Rochester, Michigan, USA"
+    affiliation: "Department of Computer Science, Oakland University, Rochester, MI, 48126"
+repository-code: "https://github.com/Ubaidafatima/Graded-SigmaPi-Pressure-Drop-Public"
 keywords:
   - graded neural networks
   - Sigma–Pi layers
