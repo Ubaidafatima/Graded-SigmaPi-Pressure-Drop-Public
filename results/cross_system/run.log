@@ -1,0 +1,40 @@
+Systems: [np.str_('Air-0.5%Surfactant'), np.str_('Air-25%CaBr2-0.004%Surfactant'), np.str_('Air-30%Glycerin '), np.str_('Air-75%CaBr2-0.02%Surfactant'), np.str_('Air-Water')]
+inner complete (np.str_('Air-0.5%Surfactant'), np.str_('Air-25%CaBr2-0.004%Surfactant'))
+inner complete (np.str_('Air-0.5%Surfactant'), np.str_('Air-Water'))
+inner complete (np.str_('Air-0.5%Surfactant'), np.str_('Air-75%CaBr2-0.02%Surfactant'))
+inner complete (np.str_('Air-0.5%Surfactant'), np.str_('Air-30%Glycerin '))
+inner complete (np.str_('Air-25%CaBr2-0.004%Surfactant'), np.str_('Air-0.5%Surfactant'))
+inner complete (np.str_('Air-25%CaBr2-0.004%Surfactant'), np.str_('Air-75%CaBr2-0.02%Surfactant'))
+inner complete (np.str_('Air-25%CaBr2-0.004%Surfactant'), np.str_('Air-30%Glycerin '))
+inner complete (np.str_('Air-25%CaBr2-0.004%Surfactant'), np.str_('Air-Water'))
+inner complete (np.str_('Air-30%Glycerin '), np.str_('Air-0.5%Surfactant'))
+inner complete (np.str_('Air-30%Glycerin '), np.str_('Air-25%CaBr2-0.004%Surfactant'))
+inner complete (np.str_('Air-30%Glycerin '), np.str_('Air-75%CaBr2-0.02%Surfactant'))
+inner complete (np.str_('Air-30%Glycerin '), np.str_('Air-Water'))
+inner complete (np.str_('Air-75%CaBr2-0.02%Surfactant'), np.str_('Air-0.5%Surfactant'))
+inner complete (np.str_('Air-75%CaBr2-0.02%Surfactant'), np.str_('Air-25%CaBr2-0.004%Surfactant'))
+inner complete (np.str_('Air-75%CaBr2-0.02%Surfactant'), np.str_('Air-30%Glycerin '))
+inner complete (np.str_('Air-75%CaBr2-0.02%Surfactant'), np.str_('Air-Water'))
+inner complete (np.str_('Air-Water'), np.str_('Air-0.5%Surfactant'))
+inner complete (np.str_('Air-Water'), np.str_('Air-25%CaBr2-0.004%Surfactant'))
+inner complete (np.str_('Air-Water'), np.str_('Air-30%Glycerin '))
+inner complete (np.str_('Air-Water'), np.str_('Air-75%CaBr2-0.02%Surfactant'))
+outer complete Air-25%CaBr2-0.004%Surfactant
+outer complete Air-75%CaBr2-0.02%Surfactant
+outer complete Air-Water
+outer complete Air-0.5%Surfactant
+outer complete Air-30%Glycerin 
+model                          Graded Sigma-Pi  Graded polynomial ridge  Ordinary MLP  Wrapped MLP
+outer                                                                                             
+Air-0.5%Surfactant                    0.063056                 0.056857      0.225920     0.074617
+Air-25%CaBr2-0.004%Surfactant         0.042342                 0.092334      0.054225     0.046886
+Air-30%Glycerin                       0.063201                 0.093669      0.102121     0.317905
+Air-75%CaBr2-0.02%Surfactant          0.092441                 0.069632      0.099534     0.056447
+Air-Water                             0.055891                 0.046409      0.068920     0.057575
+                             NMSE                RMSE_Pa                    MAE_Pa                     R2          
+                             mean       std         mean          std         mean          std      mean       std
+model                                                                                                              
+Graded Sigma-Pi          0.063386  0.018326  2698.801709   761.156531  2032.683960   727.322431  0.889384  0.033201
+Graded polynomial ridge  0.071780  0.021051  2867.834525   724.325839  1978.872399   348.604095  0.875884  0.032789
+Ordinary MLP             0.110144  0.067837  3398.835544   898.414404  2392.251028   703.782391  0.805386  0.128506
+Wrapped MLP              0.110686  0.116269  3278.867051  1654.603600  2597.976754  1592.334030  0.810982  0.190826

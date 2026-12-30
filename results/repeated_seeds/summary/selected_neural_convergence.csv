@@ -1,0 +1,4 @@
+model,sum,count
+Graded Sigma-Pi,9,10
+Ordinary MLP,4,10
+Wrapped MLP,0,10

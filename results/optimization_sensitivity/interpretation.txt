@@ -1,0 +1,3 @@
+The graded factorized model retains the lowest mean NMSE among the three parameter-matched architectures at the expanded budget.
+The factorized model also has lower mean NMSE than graded ridge, although the regularizers are not equivalent and the comparison does not isolate factorization alone.
+{'Wrapped MLP': 3, 'Ordinary MLP': 5, 'Graded polynomial ridge': 2}

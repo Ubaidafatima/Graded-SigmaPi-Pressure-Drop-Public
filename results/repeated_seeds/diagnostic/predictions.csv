@@ -1,0 +1,1751 @@
+seed,model,row_index,system,predicted_Pa
+42,Graded polynomial ridge,278,Air-0.5%Surfactant,1398.1924225601958
+42,Graded polynomial ridge,451,Air-0.5%Surfactant,11675.898479996878
+42,Graded polynomial ridge,447,Air-0.5%Surfactant,19053.670566262845
+42,Graded polynomial ridge,429,Air-0.5%Surfactant,8713.945231137293
+42,Graded polynomial ridge,268,Air-0.5%Surfactant,748.9975433499238
+42,Graded polynomial ridge,264,Air-0.5%Surfactant,1127.998498615327
+42,Graded polynomial ridge,292,Air-0.5%Surfactant,1634.9481568830258
+42,Graded polynomial ridge,436,Air-0.5%Surfactant,16447.411031969037
+42,Graded polynomial ridge,269,Air-0.5%Surfactant,546.490969900893
+42,Graded polynomial ridge,311,Air-0.5%Surfactant,3603.812999535182
+42,Graded polynomial ridge,416,Air-0.5%Surfactant,5622.869152686511
+42,Graded polynomial ridge,283,Air-0.5%Surfactant,945.0706246601276
+42,Graded polynomial ridge,240,Air-0.5%Surfactant,678.9668230868107
+42,Graded polynomial ridge,336,Air-0.5%Surfactant,2550.347222608245
+42,Graded polynomial ridge,409,Air-0.5%Surfactant,9479.412784780969
+42,Graded polynomial ridge,373,Air-0.5%Surfactant,2995.34624016036
+42,Graded polynomial ridge,450,Air-0.5%Surfactant,20149.332011496695
+42,Graded polynomial ridge,275,Air-0.5%Surfactant,884.3952266295106
+42,Graded polynomial ridge,344,Air-0.5%Surfactant,2722.614948921084
+42,Graded polynomial ridge,256,Air-0.5%Surfactant,294.5271884153887
+42,Graded polynomial ridge,253,Air-0.5%Surfactant,905.9865038410618
+42,Graded polynomial ridge,397,Air-0.5%Surfactant,7386.992010152462
+42,Graded polynomial ridge,298,Air-0.5%Surfactant,3469.587432179797
+42,Graded polynomial ridge,281,Air-0.5%Surfactant,1019.4574165970682
+42,Graded polynomial ridge,347,Air-0.5%Surfactant,2281.8381172894765
+42,Graded polynomial ridge,374,Air-0.5%Surfactant,2946.8990123545923
+42,Graded polynomial ridge,415,Air-0.5%Surfactant,9818.694595345467
+42,Graded polynomial ridge,248,Air-0.5%Surfactant,224.21340163841754
+42,Graded polynomial ridge,375,Air-0.5%Surfactant,3361.77027507033
+42,Graded polynomial ridge,428,Air-0.5%Surfactant,7371.637741274374
+42,Graded polynomial ridge,270,Air-0.5%Surfactant,712.5583012734566
+42,Graded polynomial ridge,331,Air-0.5%Surfactant,2437.9828801860253
+42,Graded polynomial ridge,427,Air-0.5%Surfactant,12504.230601114574
+42,Graded polynomial ridge,439,Air-0.5%Surfactant,15853.905374831347
+42,Graded polynomial ridge,370,Air-0.5%Surfactant,3360.0806382763676
+42,Graded polynomial ridge,804,Air-25%CaBr2-0.004%Surfactant,2844.4451203498506
+42,Graded polynomial ridge,920,Air-25%CaBr2-0.004%Surfactant,16371.76278005552
+42,Graded polynomial ridge,743,Air-25%CaBr2-0.004%Surfactant,1258.857202679086
+42,Graded polynomial ridge,790,Air-25%CaBr2-0.004%Surfactant,2393.592966822762
+42,Graded polynomial ridge,927,Air-25%CaBr2-0.004%Surfactant,30733.340058684138
+42,Graded polynomial ridge,742,Air-25%CaBr2-0.004%Surfactant,620.3351265810863
+42,Graded polynomial ridge,801,Air-25%CaBr2-0.004%Surfactant,3515.95578933444
+42,Graded polynomial ridge,858,Air-25%CaBr2-0.004%Surfactant,3648.1453756775913
+42,Graded polynomial ridge,737,Air-25%CaBr2-0.004%Surfactant,1099.6208294627916
+42,Graded polynomial ridge,883,Air-25%CaBr2-0.004%Surfactant,12978.250476634144
+42,Graded polynomial ridge,795,Air-25%CaBr2-0.004%Surfactant,2133.530603430107
+42,Graded polynomial ridge,806,Air-25%CaBr2-0.004%Surfactant,846.1078879072473
+42,Graded polynomial ridge,777,Air-25%CaBr2-0.004%Surfactant,1985.235457686772
+42,Graded polynomial ridge,824,Air-25%CaBr2-0.004%Surfactant,4169.882373052122
+42,Graded polynomial ridge,882,Air-25%CaBr2-0.004%Surfactant,13136.807375550883
+42,Graded polynomial ridge,928,Air-25%CaBr2-0.004%Surfactant,31727.575379056383
+42,Graded polynomial ridge,837,Air-25%CaBr2-0.004%Surfactant,4579.137207749902
+42,Graded polynomial ridge,867,Air-25%CaBr2-0.004%Surfactant,10326.44523125165
+42,Graded polynomial ridge,895,Air-25%CaBr2-0.004%Surfactant,17017.23531267626
+42,Graded polynomial ridge,793,Air-25%CaBr2-0.004%Surfactant,680.1491624637064
+42,Graded polynomial ridge,931,Air-25%CaBr2-0.004%Surfactant,19633.338008327006
+42,Graded polynomial ridge,911,Air-25%CaBr2-0.004%Surfactant,18172.10067541397
+42,Graded polynomial ridge,888,Air-25%CaBr2-0.004%Surfactant,13531.102730373292
+42,Graded polynomial ridge,847,Air-25%CaBr2-0.004%Surfactant,4408.614543866694
+42,Graded polynomial ridge,839,Air-25%CaBr2-0.004%Surfactant,4955.316613839642
+42,Graded polynomial ridge,919,Air-25%CaBr2-0.004%Surfactant,14276.469646477828
+42,Graded polynomial ridge,811,Air-25%CaBr2-0.004%Surfactant,3820.0370590135276
+42,Graded polynomial ridge,851,Air-25%CaBr2-0.004%Surfactant,7061.152449426527
+42,Graded polynomial ridge,828,Air-25%CaBr2-0.004%Surfactant,4025.2574915280593
+42,Graded polynomial ridge,733,Air-25%CaBr2-0.004%Surfactant,1911.986613115696
+42,Graded polynomial ridge,772,Air-25%CaBr2-0.004%Surfactant,2825.712714733734
+42,Graded polynomial ridge,739,Air-25%CaBr2-0.004%Surfactant,1027.617789098038
+42,Graded polynomial ridge,874,Air-25%CaBr2-0.004%Surfactant,9586.797125726956
+42,Graded polynomial ridge,908,Air-25%CaBr2-0.004%Surfactant,11564.53990362455
+42,Graded polynomial ridge,756,Air-25%CaBr2-0.004%Surfactant,1466.0472772621672
+42,Graded polynomial ridge,616,Air-30%Glycerin ,6283.579112805781
+42,Graded polynomial ridge,676,Air-30%Glycerin ,16814.321639085305
+42,Graded polynomial ridge,550,Air-30%Glycerin ,2354.6149227463516
+42,Graded polynomial ridge,536,Air-30%Glycerin ,1763.9843457576649
+42,Graded polynomial ridge,666,Air-30%Glycerin ,16841.95750793738
+42,Graded polynomial ridge,692,Air-30%Glycerin ,28138.162851576766
+42,Graded polynomial ridge,645,Air-30%Glycerin ,12979.189382772305
+42,Graded polynomial ridge,698,Air-30%Glycerin ,23813.658634662355
+42,Graded polynomial ridge,582,Air-30%Glycerin ,2628.2365059649155
+42,Graded polynomial ridge,646,Air-30%Glycerin ,12894.088090527846
+42,Graded polynomial ridge,665,Air-30%Glycerin ,15450.091539516647
+42,Graded polynomial ridge,656,Air-30%Glycerin ,15345.165933821385
+42,Graded polynomial ridge,623,Air-30%Glycerin ,6706.705219188955
+42,Graded polynomial ridge,696,Air-30%Glycerin ,18938.794538812053
+42,Graded polynomial ridge,499,Air-30%Glycerin ,1164.449193757621
+42,Graded polynomial ridge,598,Air-30%Glycerin ,1409.4151255645563
+42,Graded polynomial ridge,643,Air-30%Glycerin ,12112.217722531112
+42,Graded polynomial ridge,501,Air-30%Glycerin ,1056.0342546512472
+42,Graded polynomial ridge,662,Air-30%Glycerin ,10374.125943739193
+42,Graded polynomial ridge,635,Air-30%Glycerin ,9018.101313426987
+42,Graded polynomial ridge,628,Air-30%Glycerin ,8179.878406461293
+42,Graded polynomial ridge,567,Air-30%Glycerin ,2709.1867032878044
+42,Graded polynomial ridge,677,Air-30%Glycerin ,18725.475102177243
+42,Graded polynomial ridge,657,Air-30%Glycerin ,15903.036684671502
+42,Graded polynomial ridge,507,Air-30%Glycerin ,-76.7786774717846
+42,Graded polynomial ridge,526,Air-30%Glycerin ,1846.8587153491333
+42,Graded polynomial ridge,674,Air-30%Glycerin ,12931.62340128673
+42,Graded polynomial ridge,680,Air-30%Glycerin ,22811.230033318043
+42,Graded polynomial ridge,622,Air-30%Glycerin ,6178.4079406707215
+42,Graded polynomial ridge,678,Air-30%Glycerin ,20348.164565383497
+42,Graded polynomial ridge,478,Air-30%Glycerin ,-415.99092561650406
+42,Graded polynomial ridge,537,Air-30%Glycerin ,2027.9372385607885
+42,Graded polynomial ridge,511,Air-30%Glycerin ,1398.2743640002075
+42,Graded polynomial ridge,473,Air-30%Glycerin ,534.4396987644009
+42,Graded polynomial ridge,610,Air-30%Glycerin ,4571.410712618586
+42,Graded polynomial ridge,968,Air-75%CaBr2-0.02%Surfactant,1770.910438468019
+42,Graded polynomial ridge,1010,Air-75%CaBr2-0.02%Surfactant,2821.447816001741
+42,Graded polynomial ridge,1016,Air-75%CaBr2-0.02%Surfactant,1115.565765394353
+42,Graded polynomial ridge,1150,Air-75%CaBr2-0.02%Surfactant,34878.71351001951
+42,Graded polynomial ridge,1166,Air-75%CaBr2-0.02%Surfactant,29032.354120937627
+42,Graded polynomial ridge,1066,Air-75%CaBr2-0.02%Surfactant,86.50468453904283
+42,Graded polynomial ridge,993,Air-75%CaBr2-0.02%Surfactant,2432.403514063129
+42,Graded polynomial ridge,1144,Air-75%CaBr2-0.02%Surfactant,20307.535876946986
+42,Graded polynomial ridge,1033,Air-75%CaBr2-0.02%Surfactant,4244.957452100232
+42,Graded polynomial ridge,954,Air-75%CaBr2-0.02%Surfactant,1119.5940233330036
+42,Graded polynomial ridge,1037,Air-75%CaBr2-0.02%Surfactant,3465.4255469375207
+42,Graded polynomial ridge,1082,Air-75%CaBr2-0.02%Surfactant,6203.037090226666
+42,Graded polynomial ridge,1007,Air-75%CaBr2-0.02%Surfactant,3222.538701439264
+42,Graded polynomial ridge,1040,Air-75%CaBr2-0.02%Surfactant,-504.8943375177715
+42,Graded polynomial ridge,1013,Air-75%CaBr2-0.02%Surfactant,1334.7244599650899
+42,Graded polynomial ridge,970,Air-75%CaBr2-0.02%Surfactant,1606.206731652932
+42,Graded polynomial ridge,1096,Air-75%CaBr2-0.02%Surfactant,10396.859036703454
+42,Graded polynomial ridge,1072,Air-75%CaBr2-0.02%Surfactant,5939.149252952446
+42,Graded polynomial ridge,1134,Air-75%CaBr2-0.02%Surfactant,21494.561943098226
+42,Graded polynomial ridge,936,Air-75%CaBr2-0.02%Surfactant,-2366.4763526382376
+42,Graded polynomial ridge,1156,Air-75%CaBr2-0.02%Surfactant,27816.196223612988
+42,Graded polynomial ridge,1140,Air-75%CaBr2-0.02%Surfactant,30665.014043300253
+42,Graded polynomial ridge,1070,Air-75%CaBr2-0.02%Surfactant,4696.504568427741
+42,Graded polynomial ridge,1028,Air-75%CaBr2-0.02%Surfactant,210.25815648284598
+42,Graded polynomial ridge,996,Air-75%CaBr2-0.02%Surfactant,2748.833757490764
+42,Graded polynomial ridge,1136,Air-75%CaBr2-0.02%Surfactant,25204.40569128331
+42,Graded polynomial ridge,939,Air-75%CaBr2-0.02%Surfactant,-83.67330784889394
+42,Graded polynomial ridge,948,Air-75%CaBr2-0.02%Surfactant,-1561.2449576987763
+42,Graded polynomial ridge,940,Air-75%CaBr2-0.02%Surfactant,395.8795953844816
+42,Graded polynomial ridge,1100,Air-75%CaBr2-0.02%Surfactant,14363.30896281572
+42,Graded polynomial ridge,1125,Air-75%CaBr2-0.02%Surfactant,21794.07674800849
+42,Graded polynomial ridge,1164,Air-75%CaBr2-0.02%Surfactant,21917.30854832935
+42,Graded polynomial ridge,1062,Air-75%CaBr2-0.02%Surfactant,5468.8673622098995
+42,Graded polynomial ridge,958,Air-75%CaBr2-0.02%Surfactant,388.7378675468834
+42,Graded polynomial ridge,995,Air-75%CaBr2-0.02%Surfactant,2876.0231651734607
+42,Graded polynomial ridge,93,Air-Water,2334.4803500438384
+42,Graded polynomial ridge,195,Air-Water,9488.810116333996
+42,Graded polynomial ridge,54,Air-Water,1818.1498894483955
+42,Graded polynomial ridge,178,Air-Water,10812.405874725206
+42,Graded polynomial ridge,72,Air-Water,2623.4777108877915
+42,Graded polynomial ridge,41,Air-Water,1659.260111826212
+42,Graded polynomial ridge,215,Air-Water,21176.244811633493
+42,Graded polynomial ridge,120,Air-Water,3177.6455275924172
+42,Graded polynomial ridge,161,Air-Water,7582.394667361563
+42,Graded polynomial ridge,145,Air-Water,4132.690143046445
+42,Graded polynomial ridge,39,Air-Water,860.3872053924438
+42,Graded polynomial ridge,151,Air-Water,6002.023941453099
+42,Graded polynomial ridge,9,Air-Water,827.7924213756148
+42,Graded polynomial ridge,70,Air-Water,2648.7210143831458
+42,Graded polynomial ridge,121,Air-Water,3498.4042681323976
+42,Graded polynomial ridge,21,Air-Water,1262.875015772016
+42,Graded polynomial ridge,188,Air-Water,12871.959830704887
+42,Graded polynomial ridge,15,Air-Water,1360.6770764199416
+42,Graded polynomial ridge,176,Air-Water,10595.218557956841
+42,Graded polynomial ridge,159,Air-Water,6407.396341786362
+42,Graded polynomial ridge,118,Air-Water,2083.1230608367555
+42,Graded polynomial ridge,108,Air-Water,3247.575018417885
+42,Graded polynomial ridge,114,Air-Water,3058.20290745851
+42,Graded polynomial ridge,37,Air-Water,2294.973293613265
+42,Graded polynomial ridge,4,Air-Water,1513.1428966213325
+42,Graded polynomial ridge,221,Air-Water,20119.222246195648
+42,Graded polynomial ridge,210,Air-Water,16896.267960593017
+42,Graded polynomial ridge,191,Air-Water,13876.677122548344
+42,Graded polynomial ridge,101,Air-Water,2766.769743834425
+42,Graded polynomial ridge,13,Air-Water,673.6493060526154
+42,Graded polynomial ridge,154,Air-Water,5815.719658584069
+42,Graded polynomial ridge,76,Air-Water,2874.877723647558
+42,Graded polynomial ridge,201,Air-Water,16412.60521994733
+42,Graded polynomial ridge,105,Air-Water,1925.467938097235
+42,Graded polynomial ridge,175,Air-Water,10254.27766997767
+43,Graded polynomial ridge,391,Air-0.5%Surfactant,3612.738934959498
+43,Graded polynomial ridge,325,Air-0.5%Surfactant,523.1138375126336
+43,Graded polynomial ridge,321,Air-0.5%Surfactant,1606.539624115744
+43,Graded polynomial ridge,392,Air-0.5%Surfactant,4708.744687540209
+43,Graded polynomial ridge,243,Air-0.5%Surfactant,-135.9932561851962
+43,Graded polynomial ridge,465,Air-0.5%Surfactant,20308.012551675605
+43,Graded polynomial ridge,458,Air-0.5%Surfactant,22386.44849824853
+43,Graded polynomial ridge,433,Air-0.5%Surfactant,13868.457770127196
+43,Graded polynomial ridge,328,Air-0.5%Surfactant,2024.9268048952222
+43,Graded polynomial ridge,265,Air-0.5%Surfactant,1180.870408778645
+43,Graded polynomial ridge,238,Air-0.5%Surfactant,713.3155716670135
+43,Graded polynomial ridge,436,Air-0.5%Surfactant,16236.080404055701
+43,Graded polynomial ridge,253,Air-0.5%Surfactant,883.6719808161772
+43,Graded polynomial ridge,366,Air-0.5%Surfactant,2218.363362476043
+43,Graded polynomial ridge,350,Air-0.5%Surfactant,4335.812738814844
+43,Graded polynomial ridge,274,Air-0.5%Surfactant,436.22678353553675
+43,Graded polynomial ridge,245,Air-0.5%Surfactant,991.9395334227879
+43,Graded polynomial ridge,352,Air-0.5%Surfactant,1335.700702530538
+43,Graded polynomial ridge,234,Air-0.5%Surfactant,-298.8855009333219
+43,Graded polynomial ridge,425,Air-0.5%Surfactant,13070.859615166422
+43,Graded polynomial ridge,261,Air-0.5%Surfactant,299.1308655663292
+43,Graded polynomial ridge,441,Air-0.5%Surfactant,10325.065139732038
+43,Graded polynomial ridge,409,Air-0.5%Surfactant,9350.335415882642
+43,Graded polynomial ridge,318,Air-0.5%Surfactant,2206.6097980047293
+43,Graded polynomial ridge,307,Air-0.5%Surfactant,1557.940678017381
+43,Graded polynomial ridge,280,Air-0.5%Surfactant,1304.8498286334263
+43,Graded polynomial ridge,315,Air-0.5%Surfactant,1810.0274648675615
+43,Graded polynomial ridge,421,Air-0.5%Surfactant,11209.476701942232
+43,Graded polynomial ridge,430,Air-0.5%Surfactant,10054.066954879429
+43,Graded polynomial ridge,323,Air-0.5%Surfactant,2332.8791309188855
+43,Graded polynomial ridge,414,Air-0.5%Surfactant,9993.153942494184
+43,Graded polynomial ridge,249,Air-0.5%Surfactant,558.6237664606326
+43,Graded polynomial ridge,416,Air-0.5%Surfactant,5281.4419707018915
+43,Graded polynomial ridge,394,Air-0.5%Surfactant,6264.885685556965
+43,Graded polynomial ridge,301,Air-0.5%Surfactant,1241.3868235672164
+43,Graded polynomial ridge,845,Air-25%CaBr2-0.004%Surfactant,2306.22111678618
+43,Graded polynomial ridge,934,Air-25%CaBr2-0.004%Surfactant,27057.025598653727
+43,Graded polynomial ridge,715,Air-25%CaBr2-0.004%Surfactant,-344.6646090761668
+43,Graded polynomial ridge,779,Air-25%CaBr2-0.004%Surfactant,2692.608747275284
+43,Graded polynomial ridge,820,Air-25%CaBr2-0.004%Surfactant,1755.6921103722557
+43,Graded polynomial ridge,799,Air-25%CaBr2-0.004%Surfactant,3732.9133628353065
+43,Graded polynomial ridge,842,Air-25%CaBr2-0.004%Surfactant,4180.608959253327
+43,Graded polynomial ridge,822,Air-25%CaBr2-0.004%Surfactant,3402.416985791495
+43,Graded polynomial ridge,709,Air-25%CaBr2-0.004%Surfactant,1170.2048194150411
+43,Graded polynomial ridge,808,Air-25%CaBr2-0.004%Surfactant,2432.0615586268264
+43,Graded polynomial ridge,880,Air-25%CaBr2-0.004%Surfactant,13725.33879916345
+43,Graded polynomial ridge,871,Air-25%CaBr2-0.004%Surfactant,5008.0723107413805
+43,Graded polynomial ridge,804,Air-25%CaBr2-0.004%Surfactant,2731.6591233021904
+43,Graded polynomial ridge,895,Air-25%CaBr2-0.004%Surfactant,17214.993406329406
+43,Graded polynomial ridge,742,Air-25%CaBr2-0.004%Surfactant,547.4572656095334
+43,Graded polynomial ridge,881,Air-25%CaBr2-0.004%Surfactant,13521.11776204148
+43,Graded polynomial ridge,759,Air-25%CaBr2-0.004%Surfactant,2562.985258277756
+43,Graded polynomial ridge,756,Air-25%CaBr2-0.004%Surfactant,1465.7336470983823
+43,Graded polynomial ridge,806,Air-25%CaBr2-0.004%Surfactant,822.3207189942777
+43,Graded polynomial ridge,933,Air-25%CaBr2-0.004%Surfactant,24577.630878322947
+43,Graded polynomial ridge,878,Air-25%CaBr2-0.004%Surfactant,12904.781431301759
+43,Graded polynomial ridge,894,Air-25%CaBr2-0.004%Surfactant,17409.335716623424
+43,Graded polynomial ridge,911,Air-25%CaBr2-0.004%Surfactant,17522.70871711291
+43,Graded polynomial ridge,897,Air-25%CaBr2-0.004%Surfactant,10305.283846968987
+43,Graded polynomial ridge,817,Air-25%CaBr2-0.004%Surfactant,3167.3515742031946
+43,Graded polynomial ridge,924,Air-25%CaBr2-0.004%Surfactant,24941.689830663912
+43,Graded polynomial ridge,887,Air-25%CaBr2-0.004%Surfactant,11853.280257959645
+43,Graded polynomial ridge,902,Air-25%CaBr2-0.004%Surfactant,18729.739210405725
+43,Graded polynomial ridge,782,Air-25%CaBr2-0.004%Surfactant,1939.2792758592805
+43,Graded polynomial ridge,755,Air-25%CaBr2-0.004%Surfactant,738.2928120123051
+43,Graded polynomial ridge,855,Air-25%CaBr2-0.004%Surfactant,6935.795352710027
+43,Graded polynomial ridge,812,Air-25%CaBr2-0.004%Surfactant,4109.7338192367615
+43,Graded polynomial ridge,819,Air-25%CaBr2-0.004%Surfactant,1005.161944140473
+43,Graded polynomial ridge,876,Air-25%CaBr2-0.004%Surfactant,11601.412430166618
+43,Graded polynomial ridge,841,Air-25%CaBr2-0.004%Surfactant,4546.903317383856
+43,Graded polynomial ridge,607,Air-30%Glycerin ,3735.170463927748
+43,Graded polynomial ridge,496,Air-30%Glycerin ,474.7712029016532
+43,Graded polynomial ridge,574,Air-30%Glycerin ,2218.8047258668935
+43,Graded polynomial ridge,571,Air-30%Glycerin ,3457.873780036049
+43,Graded polynomial ridge,666,Air-30%Glycerin ,16866.298637981894
+43,Graded polynomial ridge,696,Air-30%Glycerin ,18719.15623485929
+43,Graded polynomial ridge,635,Air-30%Glycerin ,9352.585567979133
+43,Graded polynomial ridge,517,Air-30%Glycerin ,287.1282899405765
+43,Graded polynomial ridge,556,Air-30%Glycerin ,1576.7134905832443
+43,Graded polynomial ridge,543,Air-30%Glycerin ,1136.876082574444
+43,Graded polynomial ridge,629,Air-30%Glycerin ,8927.215922103826
+43,Graded polynomial ridge,668,Air-30%Glycerin ,18958.443564626043
+43,Graded polynomial ridge,582,Air-30%Glycerin ,2487.277202166087
+43,Graded polynomial ridge,540,Air-30%Glycerin ,2106.8748649612317
+43,Graded polynomial ridge,679,Air-30%Glycerin ,21692.53192952837
+43,Graded polynomial ridge,618,Air-30%Glycerin ,6850.131811676244
+43,Graded polynomial ridge,476,Air-30%Glycerin ,-391.0515401407151
+43,Graded polynomial ridge,587,Air-30%Glycerin ,2525.677597874788
+43,Graded polynomial ridge,669,Air-30%Glycerin ,19689.387497824362
+43,Graded polynomial ridge,662,Air-30%Glycerin ,10322.924484902705
+43,Graded polynomial ridge,653,Air-30%Glycerin ,12557.710619576303
+43,Graded polynomial ridge,676,Air-30%Glycerin ,16737.775156595424
+43,Graded polynomial ridge,565,Air-30%Glycerin ,2977.6718667437167
+43,Graded polynomial ridge,563,Air-30%Glycerin ,2726.9387759628207
+43,Graded polynomial ridge,535,Air-30%Glycerin ,1327.112844770208
+43,Graded polynomial ridge,520,Air-30%Glycerin ,-8.555249909945205
+43,Graded polynomial ridge,692,Air-30%Glycerin ,28172.42790226168
+43,Graded polynomial ridge,583,Air-30%Glycerin ,2767.75015500546
+43,Graded polynomial ridge,638,Air-30%Glycerin ,7274.803038361783
+43,Graded polynomial ridge,558,Air-30%Glycerin ,3093.215001620823
+43,Graded polynomial ridge,577,Air-30%Glycerin ,3301.8283654542834
+43,Graded polynomial ridge,477,Air-30%Glycerin ,-828.8000215023569
+43,Graded polynomial ridge,641,Air-30%Glycerin ,10908.928820635043
+43,Graded polynomial ridge,537,Air-30%Glycerin ,2013.9523570313647
+43,Graded polynomial ridge,530,Air-30%Glycerin ,707.0784738389897
+43,Graded polynomial ridge,1138,Air-75%CaBr2-0.02%Surfactant,28951.627351152103
+43,Graded polynomial ridge,1011,Air-75%CaBr2-0.02%Surfactant,1893.0535480379551
+43,Graded polynomial ridge,1094,Air-75%CaBr2-0.02%Surfactant,7387.830387742467
+43,Graded polynomial ridge,987,Air-75%CaBr2-0.02%Surfactant,-456.5284469444628
+43,Graded polynomial ridge,1047,Air-75%CaBr2-0.02%Surfactant,5232.459328786167
+43,Graded polynomial ridge,1085,Air-75%CaBr2-0.02%Surfactant,9371.232372784525
+43,Graded polynomial ridge,1070,Air-75%CaBr2-0.02%Surfactant,4911.447135222708
+43,Graded polynomial ridge,1119,Air-75%CaBr2-0.02%Surfactant,10257.888414776335
+43,Graded polynomial ridge,1040,Air-75%CaBr2-0.02%Surfactant,-581.0399156715591
+43,Graded polynomial ridge,1039,Air-75%CaBr2-0.02%Surfactant,2265.720896501543
+43,Graded polynomial ridge,975,Air-75%CaBr2-0.02%Surfactant,-2016.3370313166329
+43,Graded polynomial ridge,1062,Air-75%CaBr2-0.02%Surfactant,5502.787587422711
+43,Graded polynomial ridge,1048,Air-75%CaBr2-0.02%Surfactant,5293.031291282897
+43,Graded polynomial ridge,1061,Air-75%CaBr2-0.02%Surfactant,5959.935324599815
+43,Graded polynomial ridge,1004,Air-75%CaBr2-0.02%Surfactant,1715.1698915824725
+43,Graded polynomial ridge,978,Air-75%CaBr2-0.02%Surfactant,889.451862718417
+43,Graded polynomial ridge,1140,Air-75%CaBr2-0.02%Surfactant,30611.523909024214
+43,Graded polynomial ridge,940,Air-75%CaBr2-0.02%Surfactant,215.38600238217757
+43,Graded polynomial ridge,1044,Air-75%CaBr2-0.02%Surfactant,3866.6798224867453
+43,Graded polynomial ridge,1097,Air-75%CaBr2-0.02%Surfactant,11857.02985010264
+43,Graded polynomial ridge,999,Air-75%CaBr2-0.02%Surfactant,487.78337237920016
+43,Graded polynomial ridge,1006,Air-75%CaBr2-0.02%Surfactant,2977.3165524782967
+43,Graded polynomial ridge,1149,Air-75%CaBr2-0.02%Surfactant,31511.689945695158
+43,Graded polynomial ridge,1017,Air-75%CaBr2-0.02%Surfactant,2136.529508378141
+43,Graded polynomial ridge,1144,Air-75%CaBr2-0.02%Surfactant,19769.264051303882
+43,Graded polynomial ridge,1071,Air-75%CaBr2-0.02%Surfactant,5647.9796558857215
+43,Graded polynomial ridge,1155,Air-75%CaBr2-0.02%Surfactant,23670.861926900743
+43,Graded polynomial ridge,1001,Air-75%CaBr2-0.02%Surfactant,-1455.8749963567295
+43,Graded polynomial ridge,1013,Air-75%CaBr2-0.02%Surfactant,878.3311326073799
+43,Graded polynomial ridge,962,Air-75%CaBr2-0.02%Surfactant,-2290.3167664564303
+43,Graded polynomial ridge,1046,Air-75%CaBr2-0.02%Surfactant,4961.5534815084275
+43,Graded polynomial ridge,950,Air-75%CaBr2-0.02%Surfactant,-1729.0314420943682
+43,Graded polynomial ridge,983,Air-75%CaBr2-0.02%Surfactant,2094.310316432997
+43,Graded polynomial ridge,1038,Air-75%CaBr2-0.02%Surfactant,2604.54062611991
+43,Graded polynomial ridge,1026,Air-75%CaBr2-0.02%Surfactant,1565.363554293515
+43,Graded polynomial ridge,12,Air-Water,3710.947922552146
+43,Graded polynomial ridge,186,Air-Water,11114.709277614527
+43,Graded polynomial ridge,107,Air-Water,2993.2838265371283
+43,Graded polynomial ridge,131,Air-Water,2271.577643009315
+43,Graded polynomial ridge,193,Air-Water,13722.672329230947
+43,Graded polynomial ridge,31,Air-Water,1929.2851020289456
+43,Graded polynomial ridge,99,Air-Water,2938.281257574568
+43,Graded polynomial ridge,86,Air-Water,2618.3922762903317
+43,Graded polynomial ridge,91,Air-Water,1271.528530762934
+43,Graded polynomial ridge,197,Air-Water,12321.213004559997
+43,Graded polynomial ridge,100,Air-Water,2675.586451146624
+43,Graded polynomial ridge,142,Air-Water,5583.920953370585
+43,Graded polynomial ridge,81,Air-Water,2558.4421581178617
+43,Graded polynomial ridge,208,Air-Water,13129.686355921973
+43,Graded polynomial ridge,153,Air-Water,5688.168427076772
+43,Graded polynomial ridge,201,Air-Water,16075.128223019383
+43,Graded polynomial ridge,8,Air-Water,857.2188848076411
+43,Graded polynomial ridge,210,Air-Water,16373.984848396372
+43,Graded polynomial ridge,187,Air-Water,11957.891395192531
+43,Graded polynomial ridge,19,Air-Water,1632.0866740664778
+43,Graded polynomial ridge,184,Air-Water,8767.352895912803
+43,Graded polynomial ridge,95,Air-Water,3044.4371502855215
+43,Graded polynomial ridge,44,Air-Water,2170.9524164021173
+43,Graded polynomial ridge,119,Air-Water,2739.638121182008
+43,Graded polynomial ridge,207,Air-Water,11073.479832982339
+43,Graded polynomial ridge,104,Air-Water,1402.6177759134596
+43,Graded polynomial ridge,41,Air-Water,1640.805292602199
+43,Graded polynomial ridge,135,Air-Water,4058.3825177128188
+43,Graded polynomial ridge,166,Air-Water,7990.083325162618
+43,Graded polynomial ridge,9,Air-Water,612.4214370651043
+43,Graded polynomial ridge,22,Air-Water,882.2268937750457
+43,Graded polynomial ridge,199,Air-Water,14616.872463377495
+43,Graded polynomial ridge,143,Air-Water,2519.904721057418
+43,Graded polynomial ridge,105,Air-Water,1924.0866310073275
+43,Graded polynomial ridge,108,Air-Water,3291.03566302579
+44,Graded polynomial ridge,434,Air-0.5%Surfactant,14710.789334775523
+44,Graded polynomial ridge,408,Air-0.5%Surfactant,8844.620543687313
+44,Graded polynomial ridge,449,Air-0.5%Surfactant,20170.30038791963
+44,Graded polynomial ridge,323,Air-0.5%Surfactant,2323.7168834972367
+44,Graded polynomial ridge,309,Air-0.5%Surfactant,1407.1911666142564
+44,Graded polynomial ridge,430,Air-0.5%Surfactant,10224.930591270899
+44,Graded polynomial ridge,243,Air-0.5%Surfactant,-60.74040430982181
+44,Graded polynomial ridge,304,Air-0.5%Surfactant,1902.9953478247887
+44,Graded polynomial ridge,407,Air-0.5%Surfactant,8183.876759774341
+44,Graded polynomial ridge,283,Air-0.5%Surfactant,856.0644000426137
+44,Graded polynomial ridge,251,Air-0.5%Surfactant,948.7900671964713
+44,Graded polynomial ridge,398,Air-0.5%Surfactant,7506.809511886248
+44,Graded polynomial ridge,348,Air-0.5%Surfactant,2310.7253694995247
+44,Graded polynomial ridge,429,Air-0.5%Surfactant,8485.4813273475
+44,Graded polynomial ridge,257,Air-0.5%Surfactant,344.6793203115093
+44,Graded polynomial ridge,308,Air-0.5%Surfactant,1343.0141578621576
+44,Graded polynomial ridge,326,Air-0.5%Surfactant,969.2921973484088
+44,Graded polynomial ridge,245,Air-0.5%Surfactant,964.4990924408772
+44,Graded polynomial ridge,258,Air-0.5%Surfactant,1164.3183083979704
+44,Graded polynomial ridge,273,Air-0.5%Surfactant,30.433023490019856
+44,Graded polynomial ridge,392,Air-0.5%Surfactant,4681.975071123142
+44,Graded polynomial ridge,349,Air-0.5%Surfactant,2864.7677608986364
+44,Graded polynomial ridge,421,Air-0.5%Surfactant,11232.344539803782
+44,Graded polynomial ridge,319,Air-0.5%Surfactant,2156.169118823628
+44,Graded polynomial ridge,268,Air-0.5%Surfactant,723.4048657873846
+44,Graded polynomial ridge,253,Air-0.5%Surfactant,922.296075598543
+44,Graded polynomial ridge,352,Air-0.5%Surfactant,1274.768196784231
+44,Graded polynomial ridge,347,Air-0.5%Surfactant,2296.539426906915
+44,Graded polynomial ridge,358,Air-0.5%Surfactant,3053.759022422608
+44,Graded polynomial ridge,271,Air-0.5%Surfactant,1374.6469562177551
+44,Graded polynomial ridge,331,Air-0.5%Surfactant,2466.464067900199
+44,Graded polynomial ridge,440,Air-0.5%Surfactant,9148.881247626005
+44,Graded polynomial ridge,368,Air-0.5%Surfactant,3028.873508933122
+44,Graded polynomial ridge,241,Air-0.5%Surfactant,567.6200687942173
+44,Graded polynomial ridge,353,Air-0.5%Surfactant,1926.8452391201938
+44,Graded polynomial ridge,771,Air-25%CaBr2-0.004%Surfactant,2630.801877211868
+44,Graded polynomial ridge,711,Air-25%CaBr2-0.004%Surfactant,266.4580449374742
+44,Graded polynomial ridge,919,Air-25%CaBr2-0.004%Surfactant,13903.73332428775
+44,Graded polynomial ridge,890,Air-25%CaBr2-0.004%Surfactant,15368.129740771601
+44,Graded polynomial ridge,907,Air-25%CaBr2-0.004%Surfactant,21549.62002440192
+44,Graded polynomial ridge,713,Air-25%CaBr2-0.004%Surfactant,103.29928738583995
+44,Graded polynomial ridge,932,Air-25%CaBr2-0.004%Surfactant,22247.52269388096
+44,Graded polynomial ridge,924,Air-25%CaBr2-0.004%Surfactant,25108.750430367385
+44,Graded polynomial ridge,875,Air-25%CaBr2-0.004%Surfactant,10603.970665525456
+44,Graded polynomial ridge,714,Air-25%CaBr2-0.004%Surfactant,1050.1647594685255
+44,Graded polynomial ridge,856,Air-25%CaBr2-0.004%Surfactant,6889.110989162776
+44,Graded polynomial ridge,825,Air-25%CaBr2-0.004%Surfactant,4439.649377541073
+44,Graded polynomial ridge,747,Air-25%CaBr2-0.004%Surfactant,2322.1615530795216
+44,Graded polynomial ridge,764,Air-25%CaBr2-0.004%Surfactant,1506.8251015452788
+44,Graded polynomial ridge,775,Air-25%CaBr2-0.004%Surfactant,2724.32619165837
+44,Graded polynomial ridge,873,Air-25%CaBr2-0.004%Surfactant,8013.413430949466
+44,Graded polynomial ridge,929,Air-25%CaBr2-0.004%Surfactant,31603.20704085292
+44,Graded polynomial ridge,800,Air-25%CaBr2-0.004%Surfactant,3757.719395340871
+44,Graded polynomial ridge,846,Air-25%CaBr2-0.004%Surfactant,3158.4296504524873
+44,Graded polynomial ridge,708,Air-25%CaBr2-0.004%Surfactant,1372.0095619013803
+44,Graded polynomial ridge,862,Air-25%CaBr2-0.004%Surfactant,8210.474007559069
+44,Graded polynomial ridge,931,Air-25%CaBr2-0.004%Surfactant,19168.909954474915
+44,Graded polynomial ridge,705,Air-25%CaBr2-0.004%Surfactant,1040.9986794559936
+44,Graded polynomial ridge,813,Air-25%CaBr2-0.004%Surfactant,4146.401582925609
+44,Graded polynomial ridge,879,Air-25%CaBr2-0.004%Surfactant,13618.840646797376
+44,Graded polynomial ridge,853,Air-25%CaBr2-0.004%Surfactant,7521.532616939613
+44,Graded polynomial ridge,706,Air-25%CaBr2-0.004%Surfactant,1276.3461315740226
+44,Graded polynomial ridge,758,Air-25%CaBr2-0.004%Surfactant,2345.513217184236
+44,Graded polynomial ridge,850,Air-25%CaBr2-0.004%Surfactant,6662.344779289875
+44,Graded polynomial ridge,756,Air-25%CaBr2-0.004%Surfactant,1451.1206333582195
+44,Graded polynomial ridge,721,Air-25%CaBr2-0.004%Surfactant,1681.0378486066613
+44,Graded polynomial ridge,836,Air-25%CaBr2-0.004%Surfactant,4216.963054175455
+44,Graded polynomial ridge,735,Air-25%CaBr2-0.004%Surfactant,1943.632716831477
+44,Graded polynomial ridge,725,Air-25%CaBr2-0.004%Surfactant,313.8108540687571
+44,Graded polynomial ridge,821,Air-25%CaBr2-0.004%Surfactant,2600.44664424942
+44,Graded polynomial ridge,549,Air-30%Glycerin ,2086.617426482397
+44,Graded polynomial ridge,487,Air-30%Glycerin ,816.0709443246784
+44,Graded polynomial ridge,611,Air-30%Glycerin ,2751.7674703405846
+44,Graded polynomial ridge,528,Air-30%Glycerin ,1518.3491837294082
+44,Graded polynomial ridge,563,Air-30%Glycerin ,2748.712611953053
+44,Graded polynomial ridge,700,Air-30%Glycerin ,28335.912073462612
+44,Graded polynomial ridge,686,Air-30%Glycerin ,17750.621226039708
+44,Graded polynomial ridge,482,Air-30%Glycerin ,-174.0490605850703
+44,Graded polynomial ridge,495,Air-30%Glycerin ,42.78938012509966
+44,Graded polynomial ridge,533,Air-30%Glycerin ,212.11161869612036
+44,Graded polynomial ridge,508,Air-30%Glycerin ,265.1187996923335
+44,Graded polynomial ridge,536,Air-30%Glycerin ,1778.4202188112104
+44,Graded polynomial ridge,683,Air-30%Glycerin ,25649.52054439798
+44,Graded polynomial ridge,581,Air-30%Glycerin ,2943.841826158059
+44,Graded polynomial ridge,654,Air-30%Glycerin ,13730.182728059102
+44,Graded polynomial ridge,694,Air-30%Glycerin ,30601.744018923368
+44,Graded polynomial ridge,539,Air-30%Glycerin ,2279.4785865353206
+44,Graded polynomial ridge,652,Air-30%Glycerin ,11135.16884026296
+44,Graded polynomial ridge,507,Air-30%Glycerin ,-198.27626301788052
+44,Graded polynomial ridge,491,Air-30%Glycerin ,-169.92801867916975
+44,Graded polynomial ridge,616,Air-30%Glycerin ,6408.788913694882
+44,Graded polynomial ridge,685,Air-30%Glycerin ,15925.145687819984
+44,Graded polynomial ridge,670,Air-30%Glycerin ,20762.844129125657
+44,Graded polynomial ridge,681,Air-30%Glycerin ,23698.038202506166
+44,Graded polynomial ridge,691,Air-30%Glycerin ,27019.756252626135
+44,Graded polynomial ridge,640,Air-30%Glycerin ,9894.48819700239
+44,Graded polynomial ridge,577,Air-30%Glycerin ,3337.5726600983144
+44,Graded polynomial ridge,473,Air-30%Glycerin ,520.4278501960005
+44,Graded polynomial ridge,520,Air-30%Glycerin ,4.1578108227785275
+44,Graded polynomial ridge,553,Air-30%Glycerin ,2649.6938845007303
+44,Graded polynomial ridge,580,Air-30%Glycerin ,3270.339949598921
+44,Graded polynomial ridge,558,Air-30%Glycerin ,3374.2019696411435
+44,Graded polynomial ridge,633,Air-30%Glycerin ,9798.608668274002
+44,Graded polynomial ridge,623,Air-30%Glycerin ,7348.176566238268
+44,Graded polynomial ridge,546,Air-30%Glycerin ,425.7182114708203
+44,Graded polynomial ridge,1157,Air-75%CaBr2-0.02%Surfactant,30159.278044773855
+44,Graded polynomial ridge,1053,Air-75%CaBr2-0.02%Surfactant,-505.8554065619038
+44,Graded polynomial ridge,1047,Air-75%CaBr2-0.02%Surfactant,5087.110544281663
+44,Graded polynomial ridge,1105,Air-75%CaBr2-0.02%Surfactant,5603.237575657537
+44,Graded polynomial ridge,1083,Air-75%CaBr2-0.02%Surfactant,7330.837136680079
+44,Graded polynomial ridge,1149,Air-75%CaBr2-0.02%Surfactant,31393.81077774779
+44,Graded polynomial ridge,1069,Air-75%CaBr2-0.02%Surfactant,3679.422237445193
+44,Graded polynomial ridge,946,Air-75%CaBr2-0.02%Surfactant,-1202.39789871069
+44,Graded polynomial ridge,1014,Air-75%CaBr2-0.02%Surfactant,-1315.672012232456
+44,Graded polynomial ridge,1066,Air-75%CaBr2-0.02%Surfactant,-180.16731455410627
+44,Graded polynomial ridge,1049,Air-75%CaBr2-0.02%Surfactant,4802.337902133759
+44,Graded polynomial ridge,1124,Air-75%CaBr2-0.02%Surfactant,20368.920641243792
+44,Graded polynomial ridge,1090,Air-75%CaBr2-0.02%Surfactant,9269.447787407984
+44,Graded polynomial ridge,961,Air-75%CaBr2-0.02%Surfactant,-1494.1749643453136
+44,Graded polynomial ridge,962,Air-75%CaBr2-0.02%Surfactant,-2289.1493898453095
+44,Graded polynomial ridge,1114,Air-75%CaBr2-0.02%Surfactant,19358.988236940437
+44,Graded polynomial ridge,1088,Air-75%CaBr2-0.02%Surfactant,10278.553381349613
+44,Graded polynomial ridge,979,Air-75%CaBr2-0.02%Surfactant,1487.7259275797724
+44,Graded polynomial ridge,1132,Air-75%CaBr2-0.02%Surfactant,16137.578701008331
+44,Graded polynomial ridge,947,Air-75%CaBr2-0.02%Surfactant,-1888.6200476882473
+44,Graded polynomial ridge,1039,Air-75%CaBr2-0.02%Surfactant,2441.0607125847996
+44,Graded polynomial ridge,1027,Air-75%CaBr2-0.02%Surfactant,-1053.5461877387215
+44,Graded polynomial ridge,952,Air-75%CaBr2-0.02%Surfactant,108.87250130676915
+44,Graded polynomial ridge,998,Air-75%CaBr2-0.02%Surfactant,1362.865276606822
+44,Graded polynomial ridge,997,Air-75%CaBr2-0.02%Surfactant,2144.979678159554
+44,Graded polynomial ridge,948,Air-75%CaBr2-0.02%Surfactant,-2101.767310700206
+44,Graded polynomial ridge,994,Air-75%CaBr2-0.02%Surfactant,2722.905201588032
+44,Graded polynomial ridge,1021,Air-75%CaBr2-0.02%Surfactant,3965.6393891667126
+44,Graded polynomial ridge,986,Air-75%CaBr2-0.02%Surfactant,25.51295047212445
+44,Graded polynomial ridge,980,Air-75%CaBr2-0.02%Surfactant,1946.968584851675
+44,Graded polynomial ridge,1033,Air-75%CaBr2-0.02%Surfactant,4258.896866346899
+44,Graded polynomial ridge,1051,Air-75%CaBr2-0.02%Surfactant,3477.4806306012842
+44,Graded polynomial ridge,1164,Air-75%CaBr2-0.02%Surfactant,21356.942732330357
+44,Graded polynomial ridge,1133,Air-75%CaBr2-0.02%Surfactant,18800.775287364748
+44,Graded polynomial ridge,1076,Air-75%CaBr2-0.02%Surfactant,5684.067508986691
+44,Graded polynomial ridge,169,Air-Water,4809.232527049578
+44,Graded polynomial ridge,12,Air-Water,3629.735507547594
+44,Graded polynomial ridge,78,Air-Water,1179.5335836260103
+44,Graded polynomial ridge,65,Air-Water,1065.1301042762805
+44,Graded polynomial ridge,29,Air-Water,1821.851117435368
+44,Graded polynomial ridge,221,Air-Water,19701.12733078191
+44,Graded polynomial ridge,130,Air-Water,1711.8439472220057
+44,Graded polynomial ridge,151,Air-Water,6063.443727824265
+44,Graded polynomial ridge,210,Air-Water,16557.42327255779
+44,Graded polynomial ridge,22,Air-Water,1023.6816376063905
+44,Graded polynomial ridge,117,Air-Water,1555.7516826955552
+44,Graded polynomial ridge,182,Air-Water,6273.54941296764
+44,Graded polynomial ridge,136,Air-Water,4202.039623845614
+44,Graded polynomial ridge,142,Air-Water,5580.323361930232
+44,Graded polynomial ridge,137,Air-Water,4234.669187363947
+44,Graded polynomial ridge,39,Air-Water,852.0286708749488
+44,Graded polynomial ridge,70,Air-Water,2724.590995209718
+44,Graded polynomial ridge,167,Air-Water,8272.177839027943
+44,Graded polynomial ridge,53,Air-Water,1375.7135210680294
+44,Graded polynomial ridge,133,Air-Water,3487.9880421470675
+44,Graded polynomial ridge,74,Air-Water,2164.6098052470866
+44,Graded polynomial ridge,218,Air-Water,13910.517533236285
+44,Graded polynomial ridge,192,Air-Water,13755.14119083513
+44,Graded polynomial ridge,76,Air-Water,2891.615646924886
+44,Graded polynomial ridge,77,Air-Water,4439.15114869247
+44,Graded polynomial ridge,104,Air-Water,1424.711321966973
+44,Graded polynomial ridge,176,Air-Water,10510.956725815138
+44,Graded polynomial ridge,26,Air-Water,753.0646150859978
+44,Graded polynomial ridge,212,Air-Water,18698.169632682628
+44,Graded polynomial ridge,3,Air-Water,1474.1979757132117
+44,Graded polynomial ridge,193,Air-Water,13719.596352223389
+44,Graded polynomial ridge,43,Air-Water,2178.95949310476
+44,Graded polynomial ridge,226,Air-Water,25150.13336120409
+44,Graded polynomial ridge,208,Air-Water,13440.019524542533
+44,Graded polynomial ridge,134,Air-Water,3850.4691563180504
+45,Graded polynomial ridge,245,Air-0.5%Surfactant,1139.9198758069217
+45,Graded polynomial ridge,433,Air-0.5%Surfactant,13945.430675566198
+45,Graded polynomial ridge,430,Air-0.5%Surfactant,10213.170669306788
+45,Graded polynomial ridge,378,Air-0.5%Surfactant,2452.553115780969
+45,Graded polynomial ridge,411,Air-0.5%Surfactant,10118.872880425222
+45,Graded polynomial ridge,235,Air-0.5%Surfactant,48.178913308551685
+45,Graded polynomial ridge,383,Air-0.5%Surfactant,5111.4718480590445
+45,Graded polynomial ridge,417,Air-0.5%Surfactant,6637.976510385153
+45,Graded polynomial ridge,287,Air-0.5%Surfactant,526.3017421312849
+45,Graded polynomial ridge,341,Air-0.5%Surfactant,2159.7716472585
+45,Graded polynomial ridge,259,Air-0.5%Surfactant,3184.2836357137767
+45,Graded polynomial ridge,283,Air-0.5%Surfactant,910.5218614426851
+45,Graded polynomial ridge,302,Air-0.5%Surfactant,1529.8916267460095
+45,Graded polynomial ridge,447,Air-0.5%Surfactant,18620.334258518338
+45,Graded polynomial ridge,269,Air-0.5%Surfactant,495.6767604201251
+45,Graded polynomial ridge,267,Air-0.5%Surfactant,1037.0786405844044
+45,Graded polynomial ridge,314,Air-0.5%Surfactant,1347.1369631751463
+45,Graded polynomial ridge,274,Air-0.5%Surfactant,397.69588415469593
+45,Graded polynomial ridge,466,Air-0.5%Surfactant,21954.2794842986
+45,Graded polynomial ridge,322,Air-0.5%Surfactant,1718.9464558008528
+45,Graded polynomial ridge,271,Air-0.5%Surfactant,1505.9350215076288
+45,Graded polynomial ridge,278,Air-0.5%Surfactant,1385.7348576117006
+45,Graded polynomial ridge,275,Air-0.5%Surfactant,845.7731409480467
+45,Graded polynomial ridge,348,Air-0.5%Surfactant,2316.60569569087
+45,Graded polynomial ridge,463,Air-0.5%Surfactant,15289.4651042934
+45,Graded polynomial ridge,301,Air-0.5%Surfactant,1173.419400975625
+45,Graded polynomial ridge,416,Air-0.5%Surfactant,5474.086902339747
+45,Graded polynomial ridge,401,Air-0.5%Surfactant,7450.119492004344
+45,Graded polynomial ridge,458,Air-0.5%Surfactant,22177.130440255016
+45,Graded polynomial ridge,387,Air-0.5%Surfactant,4968.938307397485
+45,Graded polynomial ridge,239,Air-0.5%Surfactant,728.5102326385102
+45,Graded polynomial ridge,318,Air-0.5%Surfactant,2150.999981837197
+45,Graded polynomial ridge,258,Air-0.5%Surfactant,1316.6899278006733
+45,Graded polynomial ridge,445,Air-0.5%Surfactant,16871.97077485995
+45,Graded polynomial ridge,262,Air-0.5%Surfactant,691.7351866093902
+45,Graded polynomial ridge,792,Air-25%CaBr2-0.004%Surfactant,3171.7456367961686
+45,Graded polynomial ridge,723,Air-25%CaBr2-0.004%Surfactant,1116.6051493866185
+45,Graded polynomial ridge,853,Air-25%CaBr2-0.004%Surfactant,7457.96808828963
+45,Graded polynomial ridge,905,Air-25%CaBr2-0.004%Surfactant,21744.924290976815
+45,Graded polynomial ridge,922,Air-25%CaBr2-0.004%Surfactant,21076.86852412927
+45,Graded polynomial ridge,862,Air-25%CaBr2-0.004%Surfactant,8218.395232767112
+45,Graded polynomial ridge,783,Air-25%CaBr2-0.004%Surfactant,2410.1774927859447
+45,Graded polynomial ridge,759,Air-25%CaBr2-0.004%Surfactant,2468.5544815817684
+45,Graded polynomial ridge,729,Air-25%CaBr2-0.004%Surfactant,322.303829651927
+45,Graded polynomial ridge,767,Air-25%CaBr2-0.004%Surfactant,215.58261444508423
+45,Graded polynomial ridge,856,Air-25%CaBr2-0.004%Surfactant,6841.862252225091
+45,Graded polynomial ridge,786,Air-25%CaBr2-0.004%Surfactant,3248.4288712002212
+45,Graded polynomial ridge,890,Air-25%CaBr2-0.004%Surfactant,15440.825409456455
+45,Graded polynomial ridge,873,Air-25%CaBr2-0.004%Surfactant,8066.367140898464
+45,Graded polynomial ridge,822,Air-25%CaBr2-0.004%Surfactant,3244.248782253461
+45,Graded polynomial ridge,814,Air-25%CaBr2-0.004%Surfactant,3898.7313971043077
+45,Graded polynomial ridge,826,Air-25%CaBr2-0.004%Surfactant,4453.370502139853
+45,Graded polynomial ridge,728,Air-25%CaBr2-0.004%Surfactant,-212.62528558415525
+45,Graded polynomial ridge,761,Air-25%CaBr2-0.004%Surfactant,2551.844956184579
+45,Graded polynomial ridge,802,Air-25%CaBr2-0.004%Surfactant,3071.461072010334
+45,Graded polynomial ridge,736,Air-25%CaBr2-0.004%Surfactant,1481.7848864496893
+45,Graded polynomial ridge,813,Air-25%CaBr2-0.004%Surfactant,4053.232426607269
+45,Graded polynomial ridge,769,Air-25%CaBr2-0.004%Surfactant,1587.5680909930873
+45,Graded polynomial ridge,877,Air-25%CaBr2-0.004%Surfactant,12338.50436062108
+45,Graded polynomial ridge,745,Air-25%CaBr2-0.004%Surfactant,1976.8611686231675
+45,Graded polynomial ridge,819,Air-25%CaBr2-0.004%Surfactant,885.0018960383286
+45,Graded polynomial ridge,808,Air-25%CaBr2-0.004%Surfactant,2286.761750777076
+45,Graded polynomial ridge,733,Air-25%CaBr2-0.004%Surfactant,1866.6656978774427
+45,Graded polynomial ridge,833,Air-25%CaBr2-0.004%Surfactant,1865.6224586894866
+45,Graded polynomial ridge,811,Air-25%CaBr2-0.004%Surfactant,3779.7509355507573
+45,Graded polynomial ridge,765,Air-25%CaBr2-0.004%Surfactant,1632.5134164117942
+45,Graded polynomial ridge,752,Air-25%CaBr2-0.004%Surfactant,1264.805872369814
+45,Graded polynomial ridge,828,Air-25%CaBr2-0.004%Surfactant,3979.268276835746
+45,Graded polynomial ridge,722,Air-25%CaBr2-0.004%Surfactant,1528.3978355121778
+45,Graded polynomial ridge,791,Air-25%CaBr2-0.004%Surfactant,2409.1972743293445
+45,Graded polynomial ridge,638,Air-30%Glycerin ,7287.377688423878
+45,Graded polynomial ridge,473,Air-30%Glycerin ,466.39232080572384
+45,Graded polynomial ridge,691,Air-30%Glycerin ,26777.006669787916
+45,Graded polynomial ridge,529,Air-30%Glycerin ,1009.5354804720541
+45,Graded polynomial ridge,541,Air-30%Glycerin ,1804.0967739611879
+45,Graded polynomial ridge,664,Air-30%Glycerin ,13815.787626486917
+45,Graded polynomial ridge,682,Air-30%Glycerin ,24947.477615352287
+45,Graded polynomial ridge,604,Air-30%Glycerin ,4241.341844844542
+45,Graded polynomial ridge,555,Air-30%Glycerin ,1865.9874652940075
+45,Graded polynomial ridge,673,Air-30%Glycerin ,20658.689222729055
+45,Graded polynomial ridge,525,Air-30%Glycerin ,1794.7686352619864
+45,Graded polynomial ridge,504,Air-30%Glycerin ,113.92343605794218
+45,Graded polynomial ridge,683,Air-30%Glycerin ,25467.287232857507
+45,Graded polynomial ridge,622,Air-30%Glycerin ,6390.656824957885
+45,Graded polynomial ridge,595,Air-30%Glycerin ,3053.12443606571
+45,Graded polynomial ridge,615,Air-30%Glycerin ,5924.470639343758
+45,Graded polynomial ridge,580,Air-30%Glycerin ,3117.6996967051537
+45,Graded polynomial ridge,552,Air-30%Glycerin ,2565.615533407538
+45,Graded polynomial ridge,554,Air-30%Glycerin ,2231.695996196236
+45,Graded polynomial ridge,594,Air-30%Glycerin ,3235.089118931699
+45,Graded polynomial ridge,611,Air-30%Glycerin ,2793.026248440418
+45,Graded polynomial ridge,474,Air-30%Glycerin ,402.2997346713664
+45,Graded polynomial ridge,532,Air-30%Glycerin ,2590.019023001162
+45,Graded polynomial ridge,653,Air-30%Glycerin ,12557.196946822327
+45,Graded polynomial ridge,628,Air-30%Glycerin ,8271.679347555366
+45,Graded polynomial ridge,557,Air-30%Glycerin ,2081.6886945553665
+45,Graded polynomial ridge,511,Air-30%Glycerin ,1357.4872644150598
+45,Graded polynomial ridge,485,Air-30%Glycerin ,740.2184745519866
+45,Graded polynomial ridge,544,Air-30%Glycerin ,1696.2131264234963
+45,Graded polynomial ridge,626,Air-30%Glycerin ,6528.640726068939
+45,Graded polynomial ridge,648,Air-30%Glycerin ,12713.080213109499
+45,Graded polynomial ridge,568,Air-30%Glycerin ,2311.0435647306344
+45,Graded polynomial ridge,616,Air-30%Glycerin ,6347.112626398421
+45,Graded polynomial ridge,534,Air-30%Glycerin ,729.9261878410796
+45,Graded polynomial ridge,498,Air-30%Glycerin ,1044.9757210172218
+45,Graded polynomial ridge,1062,Air-75%CaBr2-0.02%Surfactant,5612.911205224865
+45,Graded polynomial ridge,1085,Air-75%CaBr2-0.02%Surfactant,9265.05212593304
+45,Graded polynomial ridge,1155,Air-75%CaBr2-0.02%Surfactant,24299.257801777723
+45,Graded polynomial ridge,1036,Air-75%CaBr2-0.02%Surfactant,4246.884248811409
+45,Graded polynomial ridge,1031,Air-75%CaBr2-0.02%Surfactant,3373.314118557245
+45,Graded polynomial ridge,1008,Air-75%CaBr2-0.02%Surfactant,3557.55058959459
+45,Graded polynomial ridge,1046,Air-75%CaBr2-0.02%Surfactant,4933.682712350141
+45,Graded polynomial ridge,1146,Air-75%CaBr2-0.02%Surfactant,25894.14310916949
+45,Graded polynomial ridge,1077,Air-75%CaBr2-0.02%Surfactant,5202.408609277112
+45,Graded polynomial ridge,1086,Air-75%CaBr2-0.02%Surfactant,9815.42257391668
+45,Graded polynomial ridge,1120,Air-75%CaBr2-0.02%Surfactant,13204.154747312557
+45,Graded polynomial ridge,938,Air-75%CaBr2-0.02%Surfactant,-765.9069739189579
+45,Graded polynomial ridge,1059,Air-75%CaBr2-0.02%Surfactant,5477.371057014108
+45,Graded polynomial ridge,1149,Air-75%CaBr2-0.02%Surfactant,31837.352926113377
+45,Graded polynomial ridge,1049,Air-75%CaBr2-0.02%Surfactant,4923.068655540022
+45,Graded polynomial ridge,1069,Air-75%CaBr2-0.02%Surfactant,3875.24096596065
+45,Graded polynomial ridge,1110,Air-75%CaBr2-0.02%Surfactant,15372.095133449438
+45,Graded polynomial ridge,1007,Air-75%CaBr2-0.02%Surfactant,3369.7798583542585
+45,Graded polynomial ridge,962,Air-75%CaBr2-0.02%Surfactant,-2057.6479409980116
+45,Graded polynomial ridge,1081,Air-75%CaBr2-0.02%Surfactant,4873.868976494514
+45,Graded polynomial ridge,956,Air-75%CaBr2-0.02%Surfactant,1500.4929088634583
+45,Graded polynomial ridge,1030,Air-75%CaBr2-0.02%Surfactant,2555.220004652434
+45,Graded polynomial ridge,1112,Air-75%CaBr2-0.02%Surfactant,17541.011656775514
+45,Graded polynomial ridge,1106,Air-75%CaBr2-0.02%Surfactant,7766.748175237297
+45,Graded polynomial ridge,1121,Air-75%CaBr2-0.02%Surfactant,15548.66234208067
+45,Graded polynomial ridge,1165,Air-75%CaBr2-0.02%Surfactant,24553.595270208945
+45,Graded polynomial ridge,1164,Air-75%CaBr2-0.02%Surfactant,21578.087394367423
+45,Graded polynomial ridge,1060,Air-75%CaBr2-0.02%Surfactant,5798.367509010864
+45,Graded polynomial ridge,1034,Air-75%CaBr2-0.02%Surfactant,4654.770631445884
+45,Graded polynomial ridge,999,Air-75%CaBr2-0.02%Surfactant,929.5972647846473
+45,Graded polynomial ridge,952,Air-75%CaBr2-0.02%Surfactant,301.13079410167217
+45,Graded polynomial ridge,1070,Air-75%CaBr2-0.02%Surfactant,4834.128712005782
+45,Graded polynomial ridge,1133,Air-75%CaBr2-0.02%Surfactant,19244.08415027831
+45,Graded polynomial ridge,1061,Air-75%CaBr2-0.02%Surfactant,5988.934286982829
+45,Graded polynomial ridge,1091,Air-75%CaBr2-0.02%Surfactant,9013.636296790142
+45,Graded polynomial ridge,23,Air-Water,1075.4400553646801
+45,Graded polynomial ridge,22,Air-Water,881.641460977001
+45,Graded polynomial ridge,26,Air-Water,551.9227729290354
+45,Graded polynomial ridge,152,Air-Water,5688.6592950537915
+45,Graded polynomial ridge,70,Air-Water,2508.3963336940706
+45,Graded polynomial ridge,111,Air-Water,3355.2805161825154
+45,Graded polynomial ridge,64,Air-Water,4241.37442440164
+45,Graded polynomial ridge,58,Air-Water,2268.2195987675623
+45,Graded polynomial ridge,159,Air-Water,6234.572202437946
+45,Graded polynomial ridge,18,Air-Water,1585.7104914689016
+45,Graded polynomial ridge,36,Air-Water,1310.1080305839594
+45,Graded polynomial ridge,50,Air-Water,2353.5055280044658
+45,Graded polynomial ridge,193,Air-Water,13566.862154777624
+45,Graded polynomial ridge,7,Air-Water,1194.3421433149408
+45,Graded polynomial ridge,130,Air-Water,1533.342414803855
+45,Graded polynomial ridge,157,Air-Water,4290.631704530205
+45,Graded polynomial ridge,65,Air-Water,867.8563119695083
+45,Graded polynomial ridge,155,Air-Water,6954.943426741391
+45,Graded polynomial ridge,222,Air-Water,20724.88839212069
+45,Graded polynomial ridge,174,Air-Water,9546.904678197887
+45,Graded polynomial ridge,74,Air-Water,1984.505304774901
+45,Graded polynomial ridge,84,Air-Water,2796.795724658566
+45,Graded polynomial ridge,203,Air-Water,17114.568301120522
+45,Graded polynomial ridge,51,Air-Water,4090.721915466406
+45,Graded polynomial ridge,217,Air-Water,11722.154177286699
+45,Graded polynomial ridge,140,Air-Water,3653.5536289734487
+45,Graded polynomial ridge,149,Air-Water,5757.267590880414
+45,Graded polynomial ridge,109,Air-Water,3282.861473609883
+45,Graded polynomial ridge,166,Air-Water,7923.985527917495
+45,Graded polynomial ridge,96,Air-Water,3016.744717294304
+45,Graded polynomial ridge,92,Air-Water,1594.9804575402432
+45,Graded polynomial ridge,61,Air-Water,1692.8497968851455
+45,Graded polynomial ridge,201,Air-Water,16013.658358791794
+45,Graded polynomial ridge,2,Air-Water,1048.7522308272096
+45,Graded polynomial ridge,13,Air-Water,458.1899175391505
+46,Graded polynomial ridge,333,Air-0.5%Surfactant,2139.3245430294783
+46,Graded polynomial ridge,440,Air-0.5%Surfactant,9614.830518682727
+46,Graded polynomial ridge,296,Air-0.5%Surfactant,1034.631900339336
+46,Graded polynomial ridge,320,Air-0.5%Surfactant,1822.223177464963
+46,Graded polynomial ridge,351,Air-0.5%Surfactant,770.2819868350463
+46,Graded polynomial ridge,392,Air-0.5%Surfactant,4755.867394954184
+46,Graded polynomial ridge,257,Air-0.5%Surfactant,243.67425918631582
+46,Graded polynomial ridge,418,Air-0.5%Surfactant,8284.972305847015
+46,Graded polynomial ridge,427,Air-0.5%Surfactant,12623.667713464052
+46,Graded polynomial ridge,238,Air-0.5%Surfactant,665.2153793381889
+46,Graded polynomial ridge,339,Air-0.5%Surfactant,1136.2792979746198
+46,Graded polynomial ridge,311,Air-0.5%Surfactant,3523.0438583765394
+46,Graded polynomial ridge,344,Air-0.5%Surfactant,2704.662310811374
+46,Graded polynomial ridge,240,Air-0.5%Surfactant,590.9137455009551
+46,Graded polynomial ridge,236,Air-0.5%Surfactant,359.7567512827377
+46,Graded polynomial ridge,414,Air-0.5%Surfactant,9740.818044715219
+46,Graded polynomial ridge,406,Air-0.5%Surfactant,7414.481474378099
+46,Graded polynomial ridge,242,Air-0.5%Surfactant,78.38494926584383
+46,Graded polynomial ridge,304,Air-0.5%Surfactant,1851.7542939218097
+46,Graded polynomial ridge,281,Air-0.5%Surfactant,917.4507954741443
+46,Graded polynomial ridge,416,Air-0.5%Surfactant,5687.959262333364
+46,Graded polynomial ridge,442,Air-0.5%Surfactant,12989.138054647268
+46,Graded polynomial ridge,415,Air-0.5%Surfactant,10229.17878921607
+46,Graded polynomial ridge,254,Air-0.5%Surfactant,721.2786935778789
+46,Graded polynomial ridge,464,Air-0.5%Surfactant,19103.635301200822
+46,Graded polynomial ridge,434,Air-0.5%Surfactant,14784.750776908784
+46,Graded polynomial ridge,325,Air-0.5%Surfactant,497.14787710514355
+46,Graded polynomial ridge,454,Air-0.5%Surfactant,17714.804608219045
+46,Graded polynomial ridge,259,Air-0.5%Surfactant,2852.3926506816547
+46,Graded polynomial ridge,405,Air-0.5%Surfactant,6388.24166190254
+46,Graded polynomial ridge,357,Air-0.5%Surfactant,2998.915305233235
+46,Graded polynomial ridge,385,Air-0.5%Surfactant,5165.440876132665
+46,Graded polynomial ridge,420,Air-0.5%Surfactant,10498.830310483634
+46,Graded polynomial ridge,377,Air-0.5%Surfactant,1809.279873454697
+46,Graded polynomial ridge,429,Air-0.5%Surfactant,8784.301833544183
+46,Graded polynomial ridge,842,Air-25%CaBr2-0.004%Surfactant,4096.562337318501
+46,Graded polynomial ridge,836,Air-25%CaBr2-0.004%Surfactant,4177.45970496458
+46,Graded polynomial ridge,729,Air-25%CaBr2-0.004%Surfactant,304.5168352562208
+46,Graded polynomial ridge,795,Air-25%CaBr2-0.004%Surfactant,2085.043859934579
+46,Graded polynomial ridge,747,Air-25%CaBr2-0.004%Surfactant,2183.3059073839763
+46,Graded polynomial ridge,885,Air-25%CaBr2-0.004%Surfactant,8538.321375397922
+46,Graded polynomial ridge,812,Air-25%CaBr2-0.004%Surfactant,3977.110350359828
+46,Graded polynomial ridge,839,Air-25%CaBr2-0.004%Surfactant,4918.874331230704
+46,Graded polynomial ridge,934,Air-25%CaBr2-0.004%Surfactant,27918.076314512393
+46,Graded polynomial ridge,909,Air-25%CaBr2-0.004%Surfactant,13542.524959953163
+46,Graded polynomial ridge,872,Air-25%CaBr2-0.004%Surfactant,6506.361939642969
+46,Graded polynomial ridge,875,Air-25%CaBr2-0.004%Surfactant,10663.962223722765
+46,Graded polynomial ridge,879,Air-25%CaBr2-0.004%Surfactant,13501.367092215909
+46,Graded polynomial ridge,902,Air-25%CaBr2-0.004%Surfactant,18835.74623201721
+46,Graded polynomial ridge,900,Air-25%CaBr2-0.004%Surfactant,16452.07221370605
+46,Graded polynomial ridge,928,Air-25%CaBr2-0.004%Surfactant,31123.77227529215
+46,Graded polynomial ridge,931,Air-25%CaBr2-0.004%Surfactant,19996.50037844042
+46,Graded polynomial ridge,865,Air-25%CaBr2-0.004%Surfactant,9894.299592623556
+46,Graded polynomial ridge,752,Air-25%CaBr2-0.004%Surfactant,1012.7753118972091
+46,Graded polynomial ridge,775,Air-25%CaBr2-0.004%Surfactant,2577.763063559182
+46,Graded polynomial ridge,911,Air-25%CaBr2-0.004%Surfactant,18070.55318312868
+46,Graded polynomial ridge,756,Air-25%CaBr2-0.004%Surfactant,1375.9112286941074
+46,Graded polynomial ridge,932,Air-25%CaBr2-0.004%Surfactant,22988.987229113212
+46,Graded polynomial ridge,863,Air-25%CaBr2-0.004%Surfactant,8965.246857559776
+46,Graded polynomial ridge,772,Air-25%CaBr2-0.004%Surfactant,2772.581036498457
+46,Graded polynomial ridge,908,Air-25%CaBr2-0.004%Surfactant,11736.378472547893
+46,Graded polynomial ridge,799,Air-25%CaBr2-0.004%Surfactant,3603.508963184141
+46,Graded polynomial ridge,821,Air-25%CaBr2-0.004%Surfactant,2588.8852513044576
+46,Graded polynomial ridge,794,Air-25%CaBr2-0.004%Surfactant,1262.6081192448505
+46,Graded polynomial ridge,731,Air-25%CaBr2-0.004%Surfactant,1378.131962448606
+46,Graded polynomial ridge,800,Air-25%CaBr2-0.004%Surfactant,3648.783664920025
+46,Graded polynomial ridge,754,Air-25%CaBr2-0.004%Surfactant,86.50700027109855
+46,Graded polynomial ridge,736,Air-25%CaBr2-0.004%Surfactant,1370.755225038101
+46,Graded polynomial ridge,780,Air-25%CaBr2-0.004%Surfactant,418.7994668087479
+46,Graded polynomial ridge,849,Air-25%CaBr2-0.004%Surfactant,6086.0839923627245
+46,Graded polynomial ridge,689,Air-30%Glycerin ,24557.704384927933
+46,Graded polynomial ridge,694,Air-30%Glycerin ,30548.620800661225
+46,Graded polynomial ridge,628,Air-30%Glycerin ,8348.962020267565
+46,Graded polynomial ridge,646,Air-30%Glycerin ,13085.360290541834
+46,Graded polynomial ridge,570,Air-30%Glycerin ,2610.3691225679545
+46,Graded polynomial ridge,514,Air-30%Glycerin ,1429.5238212056788
+46,Graded polynomial ridge,486,Air-30%Glycerin ,805.3810033843888
+46,Graded polynomial ridge,477,Air-30%Glycerin ,-546.3076761685941
+46,Graded polynomial ridge,695,Air-30%Glycerin ,30604.637304325915
+46,Graded polynomial ridge,640,Air-30%Glycerin ,10003.816574241095
+46,Graded polynomial ridge,616,Air-30%Glycerin ,6437.004987684444
+46,Graded polynomial ridge,555,Air-30%Glycerin ,1990.1914592414794
+46,Graded polynomial ridge,526,Air-30%Glycerin ,1879.9278800321938
+46,Graded polynomial ridge,699,Air-30%Glycerin ,26911.70533031148
+46,Graded polynomial ridge,595,Air-30%Glycerin ,3202.1270689673183
+46,Graded polynomial ridge,572,Air-30%Glycerin ,942.2092241503233
+46,Graded polynomial ridge,475,Air-30%Glycerin ,288.1812943782599
+46,Graded polynomial ridge,607,Air-30%Glycerin ,3924.5634841992664
+46,Graded polynomial ridge,697,Air-30%Glycerin ,21944.929550316752
+46,Graded polynomial ridge,677,Air-30%Glycerin ,19067.298487621545
+46,Graded polynomial ridge,571,Air-30%Glycerin ,3694.5068417112807
+46,Graded polynomial ridge,613,Air-30%Glycerin ,4643.909253428458
+46,Graded polynomial ridge,671,Air-30%Glycerin ,20969.12327995204
+46,Graded polynomial ridge,541,Air-30%Glycerin ,1909.1039283437678
+46,Graded polynomial ridge,495,Air-30%Glycerin ,43.83493499262131
+46,Graded polynomial ridge,530,Air-30%Glycerin ,991.5850379923913
+46,Graded polynomial ridge,617,Air-30%Glycerin ,6720.354744820607
+46,Graded polynomial ridge,508,Air-30%Glycerin ,278.0179080617882
+46,Graded polynomial ridge,696,Air-30%Glycerin ,19977.738945015397
+46,Graded polynomial ridge,658,Air-30%Glycerin ,16725.563178652345
+46,Graded polynomial ridge,678,Air-30%Glycerin ,20615.439142718984
+46,Graded polynomial ridge,516,Air-30%Glycerin ,684.2503374896573
+46,Graded polynomial ridge,471,Air-30%Glycerin ,291.7557689910591
+46,Graded polynomial ridge,700,Air-30%Glycerin ,28909.045676736805
+46,Graded polynomial ridge,507,Air-30%Glycerin ,-177.0933000182328
+46,Graded polynomial ridge,1041,Air-75%CaBr2-0.02%Surfactant,470.559675981419
+46,Graded polynomial ridge,936,Air-75%CaBr2-0.02%Surfactant,-2743.3530369899922
+46,Graded polynomial ridge,1001,Air-75%CaBr2-0.02%Surfactant,-1438.2873450327374
+46,Graded polynomial ridge,1150,Air-75%CaBr2-0.02%Surfactant,34556.18959786672
+46,Graded polynomial ridge,952,Air-75%CaBr2-0.02%Surfactant,71.53518680885026
+46,Graded polynomial ridge,1020,Air-75%CaBr2-0.02%Surfactant,3757.8630071732887
+46,Graded polynomial ridge,994,Air-75%CaBr2-0.02%Surfactant,2704.7140307684585
+46,Graded polynomial ridge,967,Air-75%CaBr2-0.02%Surfactant,1452.6391385527907
+46,Graded polynomial ridge,1048,Air-75%CaBr2-0.02%Surfactant,5216.78990570094
+46,Graded polynomial ridge,1165,Air-75%CaBr2-0.02%Surfactant,25421.566121581458
+46,Graded polynomial ridge,1100,Air-75%CaBr2-0.02%Surfactant,14447.575803145368
+46,Graded polynomial ridge,1033,Air-75%CaBr2-0.02%Surfactant,4297.029697635506
+46,Graded polynomial ridge,1074,Air-75%CaBr2-0.02%Surfactant,6634.920104496555
+46,Graded polynomial ridge,1159,Air-75%CaBr2-0.02%Surfactant,35466.62974699793
+46,Graded polynomial ridge,1151,Air-75%CaBr2-0.02%Surfactant,36092.00184002144
+46,Graded polynomial ridge,963,Air-75%CaBr2-0.02%Surfactant,-1399.870604043113
+46,Graded polynomial ridge,982,Air-75%CaBr2-0.02%Surfactant,2303.837648231593
+46,Graded polynomial ridge,1003,Air-75%CaBr2-0.02%Surfactant,699.918425217721
+46,Graded polynomial ridge,1128,Air-75%CaBr2-0.02%Surfactant,24602.467942383653
+46,Graded polynomial ridge,1038,Air-75%CaBr2-0.02%Surfactant,2672.7704384280373
+46,Graded polynomial ridge,1107,Air-75%CaBr2-0.02%Surfactant,10181.328483583555
+46,Graded polynomial ridge,1154,Air-75%CaBr2-0.02%Surfactant,21124.739123819585
+46,Graded polynomial ridge,1160,Air-75%CaBr2-0.02%Surfactant,37322.39848059842
+46,Graded polynomial ridge,962,Air-75%CaBr2-0.02%Surfactant,-2238.8983858163756
+46,Graded polynomial ridge,1011,Air-75%CaBr2-0.02%Surfactant,1942.8869245889891
+46,Graded polynomial ridge,1112,Air-75%CaBr2-0.02%Surfactant,17428.423931074725
+46,Graded polynomial ridge,973,Air-75%CaBr2-0.02%Surfactant,-763.1855635328606
+46,Graded polynomial ridge,975,Air-75%CaBr2-0.02%Surfactant,-1978.0800586759517
+46,Graded polynomial ridge,947,Air-75%CaBr2-0.02%Surfactant,-2057.9071824931007
+46,Graded polynomial ridge,1018,Air-75%CaBr2-0.02%Surfactant,2824.968639771845
+46,Graded polynomial ridge,958,Air-75%CaBr2-0.02%Surfactant,132.40631498833798
+46,Graded polynomial ridge,1147,Air-75%CaBr2-0.02%Surfactant,28191.079190137043
+46,Graded polynomial ridge,1080,Air-75%CaBr2-0.02%Surfactant,3162.2480114599502
+46,Graded polynomial ridge,992,Air-75%CaBr2-0.02%Surfactant,1922.8569075696203
+46,Graded polynomial ridge,1045,Air-75%CaBr2-0.02%Surfactant,4397.6084119835
+46,Graded polynomial ridge,62,Air-Water,1749.37825564819
+46,Graded polynomial ridge,16,Air-Water,1468.156854554896
+46,Graded polynomial ridge,112,Air-Water,3179.2522351050125
+46,Graded polynomial ridge,83,Air-Water,2821.768581453913
+46,Graded polynomial ridge,57,Air-Water,2317.443943560151
+46,Graded polynomial ridge,154,Air-Water,5864.990726430544
+46,Graded polynomial ridge,192,Air-Water,13431.413023972638
+46,Graded polynomial ridge,65,Air-Water,958.9434930522314
+46,Graded polynomial ridge,134,Air-Water,3730.2254731770695
+46,Graded polynomial ridge,229,Air-Water,17403.809210843843
+46,Graded polynomial ridge,172,Air-Water,8129.227829686954
+46,Graded polynomial ridge,186,Air-Water,11213.57666579249
+46,Graded polynomial ridge,194,Air-Water,8212.42685778672
+46,Graded polynomial ridge,207,Air-Water,11781.029870456407
+46,Graded polynomial ridge,212,Air-Water,18753.20847083235
+46,Graded polynomial ridge,90,Air-Water,4432.054860482652
+46,Graded polynomial ridge,30,Air-Water,1797.3335981177954
+46,Graded polynomial ridge,67,Air-Water,1898.6250741578826
+46,Graded polynomial ridge,142,Air-Water,5355.154803448482
+46,Graded polynomial ridge,211,Air-Water,17843.800413861354
+46,Graded polynomial ridge,149,Air-Water,5800.190254060793
+46,Graded polynomial ridge,0,Air-Water,404.6412993294845
+46,Graded polynomial ridge,201,Air-Water,16071.45000611452
+46,Graded polynomial ridge,44,Air-Water,2074.403653191349
+46,Graded polynomial ridge,99,Air-Water,2854.070898338332
+46,Graded polynomial ridge,61,Air-Water,1670.111641454825
+46,Graded polynomial ridge,225,Air-Water,24569.389547128998
+46,Graded polynomial ridge,59,Air-Water,2240.4555246443533
+46,Graded polynomial ridge,178,Air-Water,10615.159961247755
+46,Graded polynomial ridge,153,Air-Water,5568.424876724244
+46,Graded polynomial ridge,107,Air-Water,2890.747975253292
+46,Graded polynomial ridge,19,Air-Water,1548.3368024491533
+46,Graded polynomial ridge,170,Air-Water,5846.856640423331
+46,Graded polynomial ridge,189,Air-Water,13049.815999306738
+46,Graded polynomial ridge,140,Air-Water,3627.4427174135417
+47,Graded polynomial ridge,404,Air-0.5%Surfactant,4989.327385361755
+47,Graded polynomial ridge,358,Air-0.5%Surfactant,3059.6417859673384
+47,Graded polynomial ridge,236,Air-0.5%Surfactant,369.54840284962887
+47,Graded polynomial ridge,287,Air-0.5%Surfactant,531.8689026990735
+47,Graded polynomial ridge,354,Air-0.5%Surfactant,2405.2704963048586
+47,Graded polynomial ridge,399,Air-0.5%Surfactant,7499.225014109252
+47,Graded polynomial ridge,396,Air-0.5%Surfactant,7306.570400003229
+47,Graded polynomial ridge,333,Air-0.5%Surfactant,2183.6388129505667
+47,Graded polynomial ridge,378,Air-0.5%Surfactant,2436.1383419535555
+47,Graded polynomial ridge,430,Air-0.5%Surfactant,10319.411233294113
+47,Graded polynomial ridge,275,Air-0.5%Surfactant,833.4925831646719
+47,Graded polynomial ridge,362,Air-0.5%Surfactant,3039.3073522915033
+47,Graded polynomial ridge,276,Air-0.5%Surfactant,1119.4477891386584
+47,Graded polynomial ridge,250,Air-0.5%Surfactant,741.663203156282
+47,Graded polynomial ridge,389,Air-0.5%Surfactant,5861.002880741773
+47,Graded polynomial ridge,311,Air-0.5%Surfactant,3590.1558517532335
+47,Graded polynomial ridge,460,Air-0.5%Surfactant,24816.879908238287
+47,Graded polynomial ridge,263,Air-0.5%Surfactant,927.501869906161
+47,Graded polynomial ridge,425,Air-0.5%Surfactant,13314.102275864718
+47,Graded polynomial ridge,439,Air-0.5%Surfactant,15839.479902504561
+47,Graded polynomial ridge,401,Air-0.5%Surfactant,7166.335106310744
+47,Graded polynomial ridge,283,Air-0.5%Surfactant,836.1819191242014
+47,Graded polynomial ridge,244,Air-0.5%Surfactant,114.09859912051829
+47,Graded polynomial ridge,461,Air-0.5%Surfactant,24512.551746878304
+47,Graded polynomial ridge,315,Air-0.5%Surfactant,1732.9817205954753
+47,Graded polynomial ridge,340,Air-0.5%Surfactant,1724.0139584306005
+47,Graded polynomial ridge,344,Air-0.5%Surfactant,2738.42763586758
+47,Graded polynomial ridge,317,Air-0.5%Surfactant,2110.578288551199
+47,Graded polynomial ridge,414,Air-0.5%Surfactant,9646.530230700062
+47,Graded polynomial ridge,292,Air-0.5%Surfactant,1588.128138623502
+47,Graded polynomial ridge,454,Air-0.5%Surfactant,17443.62736108217
+47,Graded polynomial ridge,328,Air-0.5%Surfactant,1950.4093086220582
+47,Graded polynomial ridge,371,Air-0.5%Surfactant,3438.6213073128642
+47,Graded polynomial ridge,309,Air-0.5%Surfactant,1371.8148161272197
+47,Graded polynomial ridge,256,Air-0.5%Surfactant,142.0608540668311
+47,Graded polynomial ridge,752,Air-25%CaBr2-0.004%Surfactant,1127.19748777493
+47,Graded polynomial ridge,890,Air-25%CaBr2-0.004%Surfactant,15814.61109922836
+47,Graded polynomial ridge,739,Air-25%CaBr2-0.004%Surfactant,762.5033541901737
+47,Graded polynomial ridge,931,Air-25%CaBr2-0.004%Surfactant,18828.902998347312
+47,Graded polynomial ridge,817,Air-25%CaBr2-0.004%Surfactant,3144.572345639019
+47,Graded polynomial ridge,887,Air-25%CaBr2-0.004%Surfactant,12093.976916988038
+47,Graded polynomial ridge,907,Air-25%CaBr2-0.004%Surfactant,21616.500255191393
+47,Graded polynomial ridge,703,Air-25%CaBr2-0.004%Surfactant,15.891471167016077
+47,Graded polynomial ridge,800,Air-25%CaBr2-0.004%Surfactant,3645.264221868062
+47,Graded polynomial ridge,737,Air-25%CaBr2-0.004%Surfactant,851.9104029210727
+47,Graded polynomial ridge,772,Air-25%CaBr2-0.004%Surfactant,2735.5191610321676
+47,Graded polynomial ridge,906,Air-25%CaBr2-0.004%Surfactant,22127.61159366816
+47,Graded polynomial ridge,891,Air-25%CaBr2-0.004%Surfactant,16592.056120003665
+47,Graded polynomial ridge,761,Air-25%CaBr2-0.004%Surfactant,2466.280019664729
+47,Graded polynomial ridge,757,Air-25%CaBr2-0.004%Surfactant,1860.1185142052761
+47,Graded polynomial ridge,787,Air-25%CaBr2-0.004%Surfactant,3243.1868766124007
+47,Graded polynomial ridge,753,Air-25%CaBr2-0.004%Surfactant,2017.4542907897116
+47,Graded polynomial ridge,802,Air-25%CaBr2-0.004%Surfactant,3033.4303211584393
+47,Graded polynomial ridge,755,Air-25%CaBr2-0.004%Surfactant,666.5682357669644
+47,Graded polynomial ridge,765,Air-25%CaBr2-0.004%Surfactant,1504.6782128405541
+47,Graded polynomial ridge,747,Air-25%CaBr2-0.004%Surfactant,2131.6680764190123
+47,Graded polynomial ridge,707,Air-25%CaBr2-0.004%Surfactant,1151.4509762065165
+47,Graded polynomial ridge,838,Air-25%CaBr2-0.004%Surfactant,4833.976523320541
+47,Graded polynomial ridge,874,Air-25%CaBr2-0.004%Surfactant,9579.730279277717
+47,Graded polynomial ridge,842,Air-25%CaBr2-0.004%Surfactant,4186.2865932671775
+47,Graded polynomial ridge,807,Air-25%CaBr2-0.004%Surfactant,1419.5700676770373
+47,Graded polynomial ridge,771,Air-25%CaBr2-0.004%Surfactant,2502.7235297233447
+47,Graded polynomial ridge,858,Air-25%CaBr2-0.004%Surfactant,3437.236556884193
+47,Graded polynomial ridge,928,Air-25%CaBr2-0.004%Surfactant,32109.3292120415
+47,Graded polynomial ridge,730,Air-25%CaBr2-0.004%Surfactant,928.8273179420414
+47,Graded polynomial ridge,774,Air-25%CaBr2-0.004%Surfactant,2850.2272311734096
+47,Graded polynomial ridge,763,Air-25%CaBr2-0.004%Surfactant,1691.6648315564107
+47,Graded polynomial ridge,746,Air-25%CaBr2-0.004%Surfactant,2078.1032978525704
+47,Graded polynomial ridge,856,Air-25%CaBr2-0.004%Surfactant,6778.22414694503
+47,Graded polynomial ridge,865,Air-25%CaBr2-0.004%Surfactant,10174.274527833786
+47,Graded polynomial ridge,488,Air-30%Glycerin ,565.4206439400042
+47,Graded polynomial ridge,619,Air-30%Glycerin ,6822.829197927218
+47,Graded polynomial ridge,567,Air-30%Glycerin ,2688.639767604181
+47,Graded polynomial ridge,615,Air-30%Glycerin ,5767.661620680704
+47,Graded polynomial ridge,495,Air-30%Glycerin ,-51.45387793477305
+47,Graded polynomial ridge,537,Air-30%Glycerin ,1905.5355613422212
+47,Graded polynomial ridge,679,Air-30%Glycerin ,21458.03469978701
+47,Graded polynomial ridge,582,Air-30%Glycerin ,2674.859213188274
+47,Graded polynomial ridge,472,Air-30%Glycerin ,346.58992915715265
+47,Graded polynomial ridge,481,Air-30%Glycerin ,-642.0708575065725
+47,Graded polynomial ridge,637,Air-30%Glycerin ,5553.961467355694
+47,Graded polynomial ridge,680,Air-30%Glycerin ,22662.771315729984
+47,Graded polynomial ridge,568,Air-30%Glycerin ,2371.321138046607
+47,Graded polynomial ridge,497,Air-30%Glycerin ,757.0924208999118
+47,Graded polynomial ridge,578,Air-30%Glycerin ,3299.0596269244597
+47,Graded polynomial ridge,630,Air-30%Glycerin ,9197.671915678904
+47,Graded polynomial ridge,687,Air-30%Glycerin ,19357.237504764675
+47,Graded polynomial ridge,550,Air-30%Glycerin ,2238.5928799509356
+47,Graded polynomial ridge,469,Air-30%Glycerin ,-447.03904812403135
+47,Graded polynomial ridge,556,Air-30%Glycerin ,1812.7372359405672
+47,Graded polynomial ridge,594,Air-30%Glycerin ,3294.2166006273933
+47,Graded polynomial ridge,552,Air-30%Glycerin ,2505.9731956806127
+47,Graded polynomial ridge,539,Air-30%Glycerin ,2121.7410653585166
+47,Graded polynomial ridge,583,Air-30%Glycerin ,2964.2785347372705
+47,Graded polynomial ridge,570,Air-30%Glycerin ,2570.6076562789667
+47,Graded polynomial ridge,692,Air-30%Glycerin ,27988.384365898448
+47,Graded polynomial ridge,520,Air-30%Glycerin ,-109.45970245883377
+47,Graded polynomial ridge,561,Air-30%Glycerin ,1722.0666031724568
+47,Graded polynomial ridge,651,Air-30%Glycerin ,8833.873116042165
+47,Graded polynomial ridge,580,Air-30%Glycerin ,3139.7157537181347
+47,Graded polynomial ridge,569,Air-30%Glycerin ,2237.9517168399975
+47,Graded polynomial ridge,624,Air-30%Glycerin ,3879.3474702282215
+47,Graded polynomial ridge,575,Air-30%Glycerin ,2543.3657844932304
+47,Graded polynomial ridge,629,Air-30%Glycerin ,8723.067345500524
+47,Graded polynomial ridge,668,Air-30%Glycerin ,18827.13861059452
+47,Graded polynomial ridge,1149,Air-75%CaBr2-0.02%Surfactant,32423.38742483924
+47,Graded polynomial ridge,1150,Air-75%CaBr2-0.02%Surfactant,35645.6167522219
+47,Graded polynomial ridge,1075,Air-75%CaBr2-0.02%Surfactant,6455.109288004051
+47,Graded polynomial ridge,1123,Air-75%CaBr2-0.02%Surfactant,19488.817224088667
+47,Graded polynomial ridge,1148,Air-75%CaBr2-0.02%Surfactant,30613.81548113916
+47,Graded polynomial ridge,1128,Air-75%CaBr2-0.02%Surfactant,25534.877460613276
+47,Graded polynomial ridge,1012,Air-75%CaBr2-0.02%Surfactant,1474.198785153831
+47,Graded polynomial ridge,1059,Air-75%CaBr2-0.02%Surfactant,5457.874895014536
+47,Graded polynomial ridge,1009,Air-75%CaBr2-0.02%Surfactant,3353.6972356223223
+47,Graded polynomial ridge,1027,Air-75%CaBr2-0.02%Surfactant,-803.5156794670195
+47,Graded polynomial ridge,1014,Air-75%CaBr2-0.02%Surfactant,-1055.8865418473817
+47,Graded polynomial ridge,964,Air-75%CaBr2-0.02%Surfactant,-191.9756230978322
+47,Graded polynomial ridge,997,Air-75%CaBr2-0.02%Surfactant,2132.732396050134
+47,Graded polynomial ridge,1132,Air-75%CaBr2-0.02%Surfactant,16336.855530044157
+47,Graded polynomial ridge,1165,Air-75%CaBr2-0.02%Surfactant,23980.65569586491
+47,Graded polynomial ridge,1002,Air-75%CaBr2-0.02%Surfactant,-377.44563134626725
+47,Graded polynomial ridge,1033,Air-75%CaBr2-0.02%Surfactant,4340.730114682048
+47,Graded polynomial ridge,1093,Air-75%CaBr2-0.02%Surfactant,5124.742242507436
+47,Graded polynomial ridge,1080,Air-75%CaBr2-0.02%Surfactant,3023.304784145336
+47,Graded polynomial ridge,1041,Air-75%CaBr2-0.02%Surfactant,504.0660069314345
+47,Graded polynomial ridge,1045,Air-75%CaBr2-0.02%Surfactant,4438.562269851606
+47,Graded polynomial ridge,1034,Air-75%CaBr2-0.02%Surfactant,4590.720259878
+47,Graded polynomial ridge,1047,Air-75%CaBr2-0.02%Surfactant,5181.456637598253
+47,Graded polynomial ridge,1136,Air-75%CaBr2-0.02%Surfactant,25638.026511054402
+47,Graded polynomial ridge,1108,Air-75%CaBr2-0.02%Surfactant,12131.91240251541
+47,Graded polynomial ridge,1077,Air-75%CaBr2-0.02%Surfactant,5226.328703003884
+47,Graded polynomial ridge,1096,Air-75%CaBr2-0.02%Surfactant,10620.182124610705
+47,Graded polynomial ridge,1139,Air-75%CaBr2-0.02%Surfactant,31169.97385519273
+47,Graded polynomial ridge,1100,Air-75%CaBr2-0.02%Surfactant,14866.456152775412
+47,Graded polynomial ridge,1098,Air-75%CaBr2-0.02%Surfactant,12915.236850047388
+47,Graded polynomial ridge,1004,Air-75%CaBr2-0.02%Surfactant,1716.9118070942573
+47,Graded polynomial ridge,946,Air-75%CaBr2-0.02%Surfactant,-1238.5427331183384
+47,Graded polynomial ridge,1052,Air-75%CaBr2-0.02%Surfactant,3318.919739878456
+47,Graded polynomial ridge,1088,Air-75%CaBr2-0.02%Surfactant,10599.731008864132
+47,Graded polynomial ridge,1127,Air-75%CaBr2-0.02%Surfactant,25396.867736571745
+47,Graded polynomial ridge,176,Air-Water,10633.160587072456
+47,Graded polynomial ridge,78,Air-Water,967.6266627117164
+47,Graded polynomial ridge,227,Air-Water,25132.10379146459
+47,Graded polynomial ridge,16,Air-Water,1361.2152477425702
+47,Graded polynomial ridge,203,Air-Water,17381.294292974017
+47,Graded polynomial ridge,149,Air-Water,5850.892129535651
+47,Graded polynomial ridge,136,Air-Water,4024.5949559836968
+47,Graded polynomial ridge,170,Air-Water,5608.879429948042
+47,Graded polynomial ridge,147,Air-Water,5223.409334488839
+47,Graded polynomial ridge,159,Air-Water,6289.381487364532
+47,Graded polynomial ridge,116,Air-Water,4709.309854030808
+47,Graded polynomial ridge,45,Air-Water,1939.3027484243582
+47,Graded polynomial ridge,107,Air-Water,2794.022523149354
+47,Graded polynomial ridge,168,Air-Water,8224.3429253311
+47,Graded polynomial ridge,80,Air-Water,1969.1336963812228
+47,Graded polynomial ridge,19,Air-Water,1424.847945079672
+47,Graded polynomial ridge,173,Air-Water,9032.135656542667
+47,Graded polynomial ridge,88,Air-Water,2275.7723119742723
+47,Graded polynomial ridge,232,Air-Water,23329.140075210442
+47,Graded polynomial ridge,51,Air-Water,3942.1663189114665
+47,Graded polynomial ridge,233,Air-Water,29465.22182890108
+47,Graded polynomial ridge,92,Air-Water,1573.8374821900757
+47,Graded polynomial ridge,192,Air-Water,13563.46729534067
+47,Graded polynomial ridge,23,Air-Water,963.636634823068
+47,Graded polynomial ridge,201,Air-Water,16452.921769646648
+47,Graded polynomial ridge,174,Air-Water,9739.657699962489
+47,Graded polynomial ridge,115,Air-Water,3391.065643289017
+47,Graded polynomial ridge,207,Air-Water,11138.662173430292
+47,Graded polynomial ridge,73,Air-Water,2155.804667561698
+47,Graded polynomial ridge,87,Air-Water,2230.5705682908856
+47,Graded polynomial ridge,199,Air-Water,14950.094026758876
+47,Graded polynomial ridge,141,Air-Water,3978.6012936302636
+47,Graded polynomial ridge,124,Air-Water,3679.193830553626
+47,Graded polynomial ridge,190,Air-Water,13980.318461619774
+47,Graded polynomial ridge,82,Air-Water,2599.0435414095236
+48,Graded polynomial ridge,381,Air-0.5%Surfactant,4521.583358494095
+48,Graded polynomial ridge,249,Air-0.5%Surfactant,580.1046403419019
+48,Graded polynomial ridge,282,Air-0.5%Surfactant,759.341292008028
+48,Graded polynomial ridge,407,Air-0.5%Surfactant,8323.160922260417
+48,Graded polynomial ridge,313,Air-0.5%Surfactant,797.9205414100181
+48,Graded polynomial ridge,234,Air-0.5%Surfactant,-229.4756812033111
+48,Graded polynomial ridge,322,Air-0.5%Surfactant,1685.9686627313001
+48,Graded polynomial ridge,259,Air-0.5%Surfactant,3517.2167937650574
+48,Graded polynomial ridge,372,Air-0.5%Surfactant,3175.407941981338
+48,Graded polynomial ridge,327,Air-0.5%Surfactant,1523.2017811279727
+48,Graded polynomial ridge,385,Air-0.5%Surfactant,5203.027168242453
+48,Graded polynomial ridge,363,Air-0.5%Surfactant,4561.867984802901
+48,Graded polynomial ridge,386,Air-0.5%Surfactant,4980.252493185931
+48,Graded polynomial ridge,404,Air-0.5%Surfactant,4957.925017184398
+48,Graded polynomial ridge,431,Air-0.5%Surfactant,11845.325900534992
+48,Graded polynomial ridge,329,Air-0.5%Surfactant,2212.2672452292336
+48,Graded polynomial ridge,270,Air-0.5%Surfactant,720.0744860907445
+48,Graded polynomial ridge,243,Air-0.5%Surfactant,38.87995361128092
+48,Graded polynomial ridge,397,Air-0.5%Surfactant,7413.431230904119
+48,Graded polynomial ridge,271,Air-0.5%Surfactant,1648.24457804876
+48,Graded polynomial ridge,380,Air-0.5%Surfactant,4000.4626620338668
+48,Graded polynomial ridge,387,Air-0.5%Surfactant,4871.953376773402
+48,Graded polynomial ridge,457,Air-0.5%Surfactant,21939.843397969657
+48,Graded polynomial ridge,465,Air-0.5%Surfactant,20427.265961112298
+48,Graded polynomial ridge,335,Air-0.5%Surfactant,1962.5074631574332
+48,Graded polynomial ridge,312,Air-0.5%Surfactant,328.8720816470738
+48,Graded polynomial ridge,252,Air-0.5%Surfactant,961.8770762661153
+48,Graded polynomial ridge,302,Air-0.5%Surfactant,1536.3114685686387
+48,Graded polynomial ridge,258,Air-0.5%Surfactant,1497.5484355332503
+48,Graded polynomial ridge,409,Air-0.5%Surfactant,9531.628345616562
+48,Graded polynomial ridge,419,Air-0.5%Surfactant,9511.957833747047
+48,Graded polynomial ridge,392,Air-0.5%Surfactant,4696.890076378048
+48,Graded polynomial ridge,369,Air-0.5%Surfactant,3221.429090294382
+48,Graded polynomial ridge,394,Air-0.5%Surfactant,6294.7766000125375
+48,Graded polynomial ridge,362,Air-0.5%Surfactant,3131.8271643688663
+48,Graded polynomial ridge,778,Air-25%CaBr2-0.004%Surfactant,2013.451924136202
+48,Graded polynomial ridge,830,Air-25%CaBr2-0.004%Surfactant,3579.776136390316
+48,Graded polynomial ridge,923,Air-25%CaBr2-0.004%Surfactant,23592.313248886174
+48,Graded polynomial ridge,925,Air-25%CaBr2-0.004%Surfactant,27264.70060957198
+48,Graded polynomial ridge,705,Air-25%CaBr2-0.004%Surfactant,1039.4502056645451
+48,Graded polynomial ridge,741,Air-25%CaBr2-0.004%Surfactant,-37.13032658374934
+48,Graded polynomial ridge,810,Air-25%CaBr2-0.004%Surfactant,3447.608801037574
+48,Graded polynomial ridge,934,Air-25%CaBr2-0.004%Surfactant,27605.229897631736
+48,Graded polynomial ridge,916,Air-25%CaBr2-0.004%Surfactant,26167.58210194716
+48,Graded polynomial ridge,710,Air-25%CaBr2-0.004%Surfactant,803.6208898942224
+48,Graded polynomial ridge,704,Air-25%CaBr2-0.004%Surfactant,658.1672020364742
+48,Graded polynomial ridge,834,Air-25%CaBr2-0.004%Surfactant,2806.8050701924144
+48,Graded polynomial ridge,815,Air-25%CaBr2-0.004%Surfactant,3440.3838353729134
+48,Graded polynomial ridge,838,Air-25%CaBr2-0.004%Surfactant,4773.066497999737
+48,Graded polynomial ridge,781,Air-25%CaBr2-0.004%Surfactant,1027.0368117075275
+48,Graded polynomial ridge,723,Air-25%CaBr2-0.004%Surfactant,1140.319459207384
+48,Graded polynomial ridge,928,Air-25%CaBr2-0.004%Surfactant,32314.828072446504
+48,Graded polynomial ridge,722,Air-25%CaBr2-0.004%Surfactant,1564.3182091209862
+48,Graded polynomial ridge,849,Air-25%CaBr2-0.004%Surfactant,6034.916816201139
+48,Graded polynomial ridge,720,Air-25%CaBr2-0.004%Surfactant,1630.6129412889693
+48,Graded polynomial ridge,714,Air-25%CaBr2-0.004%Surfactant,1612.703509757932
+48,Graded polynomial ridge,910,Air-25%CaBr2-0.004%Surfactant,15556.471856544389
+48,Graded polynomial ridge,832,Air-25%CaBr2-0.004%Surfactant,1045.9295457953974
+48,Graded polynomial ridge,721,Air-25%CaBr2-0.004%Surfactant,1642.1786515746253
+48,Graded polynomial ridge,933,Air-25%CaBr2-0.004%Surfactant,24985.155276698366
+48,Graded polynomial ridge,897,Air-25%CaBr2-0.004%Surfactant,10407.044281716157
+48,Graded polynomial ridge,802,Air-25%CaBr2-0.004%Surfactant,3001.915715618637
+48,Graded polynomial ridge,866,Air-25%CaBr2-0.004%Surfactant,10400.71236162977
+48,Graded polynomial ridge,818,Air-25%CaBr2-0.004%Surfactant,3888.2917469812705
+48,Graded polynomial ridge,906,Air-25%CaBr2-0.004%Surfactant,22224.61728316987
+48,Graded polynomial ridge,811,Air-25%CaBr2-0.004%Surfactant,3774.470981533334
+48,Graded polynomial ridge,740,Air-25%CaBr2-0.004%Surfactant,2074.932802083124
+48,Graded polynomial ridge,921,Air-25%CaBr2-0.004%Surfactant,18633.015270288197
+48,Graded polynomial ridge,876,Air-25%CaBr2-0.004%Surfactant,11670.422567926144
+48,Graded polynomial ridge,841,Air-25%CaBr2-0.004%Surfactant,4424.46750665114
+48,Graded polynomial ridge,486,Air-30%Glycerin ,774.4363492562842
+48,Graded polynomial ridge,592,Air-30%Glycerin ,3599.6182255811705
+48,Graded polynomial ridge,565,Air-30%Glycerin ,2805.805249642942
+48,Graded polynomial ridge,537,Air-30%Glycerin ,1899.0172106560287
+48,Graded polynomial ridge,605,Air-30%Glycerin ,4078.8522884197832
+48,Graded polynomial ridge,499,Air-30%Glycerin ,1076.9452819893975
+48,Graded polynomial ridge,621,Air-30%Glycerin ,5965.428746782863
+48,Graded polynomial ridge,622,Air-30%Glycerin ,6037.274825993458
+48,Graded polynomial ridge,507,Air-30%Glycerin ,-256.2149017380168
+48,Graded polynomial ridge,553,Air-30%Glycerin ,2401.4175267046303
+48,Graded polynomial ridge,614,Air-30%Glycerin ,5025.82008455468
+48,Graded polynomial ridge,496,Air-30%Glycerin ,495.4939750340607
+48,Graded polynomial ridge,587,Air-30%Glycerin ,2257.5088960319977
+48,Graded polynomial ridge,560,Air-30%Glycerin ,1041.1990658834188
+48,Graded polynomial ridge,643,Air-30%Glycerin ,11871.081588269848
+48,Graded polynomial ridge,580,Air-30%Glycerin ,2932.391279304865
+48,Graded polynomial ridge,685,Air-30%Glycerin ,14504.02013501694
+48,Graded polynomial ridge,523,Air-30%Glycerin ,1351.307149125918
+48,Graded polynomial ridge,659,Air-30%Glycerin ,16601.60671336576
+48,Graded polynomial ridge,497,Air-30%Glycerin ,822.2914060970763
+48,Graded polynomial ridge,688,Air-30%Glycerin ,21508.034661620237
+48,Graded polynomial ridge,513,Air-30%Glycerin ,1381.5748529399034
+48,Graded polynomial ridge,519,Air-30%Glycerin ,2493.7560694319654
+48,Graded polynomial ridge,522,Air-30%Glycerin ,960.5602944364002
+48,Graded polynomial ridge,531,Air-30%Glycerin ,1350.1960645117726
+48,Graded polynomial ridge,502,Air-30%Glycerin ,546.4982642025519
+48,Graded polynomial ridge,539,Air-30%Glycerin ,2073.8376294464674
+48,Graded polynomial ridge,664,Air-30%Glycerin ,13179.83256239132
+48,Graded polynomial ridge,532,Air-30%Glycerin ,2734.942765704053
+48,Graded polynomial ridge,488,Air-30%Glycerin ,614.4991946519762
+48,Graded polynomial ridge,627,Air-30%Glycerin ,7117.507244428114
+48,Graded polynomial ridge,579,Air-30%Glycerin ,3189.610924788395
+48,Graded polynomial ridge,700,Air-30%Glycerin ,27519.616888459255
+48,Graded polynomial ridge,609,Air-30%Glycerin ,3597.3976689921356
+48,Graded polynomial ridge,550,Air-30%Glycerin ,2213.3841868440572
+48,Graded polynomial ridge,982,Air-75%CaBr2-0.02%Surfactant,2537.3963937599033
+48,Graded polynomial ridge,938,Air-75%CaBr2-0.02%Surfactant,-622.9491229683151
+48,Graded polynomial ridge,955,Air-75%CaBr2-0.02%Surfactant,1529.0451404025937
+48,Graded polynomial ridge,1114,Air-75%CaBr2-0.02%Surfactant,19455.882322254416
+48,Graded polynomial ridge,1158,Air-75%CaBr2-0.02%Surfactant,33228.354977871364
+48,Graded polynomial ridge,974,Air-75%CaBr2-0.02%Surfactant,-356.5241430758223
+48,Graded polynomial ridge,1008,Air-75%CaBr2-0.02%Surfactant,3546.222176557102
+48,Graded polynomial ridge,1148,Air-75%CaBr2-0.02%Surfactant,30236.094993698538
+48,Graded polynomial ridge,1109,Air-75%CaBr2-0.02%Surfactant,13692.496529461265
+48,Graded polynomial ridge,986,Air-75%CaBr2-0.02%Surfactant,303.52123857000186
+48,Graded polynomial ridge,1057,Air-75%CaBr2-0.02%Surfactant,4230.947530758521
+48,Graded polynomial ridge,1017,Air-75%CaBr2-0.02%Surfactant,2149.6761674729332
+48,Graded polynomial ridge,1167,Air-75%CaBr2-0.02%Surfactant,32088.771902298176
+48,Graded polynomial ridge,1105,Air-75%CaBr2-0.02%Surfactant,5508.302512633804
+48,Graded polynomial ridge,996,Air-75%CaBr2-0.02%Surfactant,2868.769052346503
+48,Graded polynomial ridge,1144,Air-75%CaBr2-0.02%Surfactant,19820.906236803974
+48,Graded polynomial ridge,992,Air-75%CaBr2-0.02%Surfactant,2107.869029229745
+48,Graded polynomial ridge,1051,Air-75%CaBr2-0.02%Surfactant,3476.7293736859533
+48,Graded polynomial ridge,1082,Air-75%CaBr2-0.02%Surfactant,6172.643236517899
+48,Graded polynomial ridge,1018,Air-75%CaBr2-0.02%Surfactant,2923.163248868258
+48,Graded polynomial ridge,1169,Air-75%CaBr2-0.02%Surfactant,48227.773507149344
+48,Graded polynomial ridge,1033,Air-75%CaBr2-0.02%Surfactant,4364.041432086955
+48,Graded polynomial ridge,944,Air-75%CaBr2-0.02%Surfactant,720.4932850110299
+48,Graded polynomial ridge,936,Air-75%CaBr2-0.02%Surfactant,-2352.785789924511
+48,Graded polynomial ridge,942,Air-75%CaBr2-0.02%Surfactant,1099.5156309797228
+48,Graded polynomial ridge,1035,Air-75%CaBr2-0.02%Surfactant,4629.686113401069
+48,Graded polynomial ridge,1031,Air-75%CaBr2-0.02%Surfactant,3347.734837946792
+48,Graded polynomial ridge,1140,Air-75%CaBr2-0.02%Surfactant,31014.953998234032
+48,Graded polynomial ridge,988,Air-75%CaBr2-0.02%Surfactant,-1564.6882283031498
+48,Graded polynomial ridge,941,Air-75%CaBr2-0.02%Surfactant,937.4127901911022
+48,Graded polynomial ridge,1021,Air-75%CaBr2-0.02%Surfactant,4070.0279017490225
+48,Graded polynomial ridge,1024,Air-75%CaBr2-0.02%Surfactant,2766.0702705131334
+48,Graded polynomial ridge,1124,Air-75%CaBr2-0.02%Surfactant,20647.10062578441
+48,Graded polynomial ridge,1061,Air-75%CaBr2-0.02%Surfactant,5875.583077537647
+48,Graded polynomial ridge,964,Air-75%CaBr2-0.02%Surfactant,-74.48320704149249
+48,Graded polynomial ridge,1,Air-Water,743.9644655221972
+48,Graded polynomial ridge,233,Air-Water,29809.259734275412
+48,Graded polynomial ridge,158,Air-Water,5346.166276343319
+48,Graded polynomial ridge,55,Air-Water,1995.2130565057744
+48,Graded polynomial ridge,28,Air-Water,1368.8020846657605
+48,Graded polynomial ridge,208,Air-Water,13232.54507672252
+48,Graded polynomial ridge,125,Air-Water,3434.455835542392
+48,Graded polynomial ridge,58,Air-Water,2266.5636910158632
+48,Graded polynomial ridge,191,Air-Water,14040.182450110322
+48,Graded polynomial ridge,207,Air-Water,11068.74169621852
+48,Graded polynomial ridge,96,Air-Water,3011.003177377559
+48,Graded polynomial ridge,105,Air-Water,1734.4093637775406
+48,Graded polynomial ridge,39,Air-Water,671.2938669290791
+48,Graded polynomial ridge,162,Air-Water,7829.9653903911585
+48,Graded polynomial ridge,4,Air-Water,1406.5297807742843
+48,Graded polynomial ridge,223,Air-Water,22589.119597934925
+48,Graded polynomial ridge,67,Air-Water,1829.5172426864583
+48,Graded polynomial ridge,190,Air-Water,13974.09323943513
+48,Graded polynomial ridge,11,Air-Water,2011.3072160410504
+48,Graded polynomial ridge,209,Air-Water,15087.17010439222
+48,Graded polynomial ridge,102,Air-Water,3280.2262294148313
+48,Graded polynomial ridge,79,Air-Water,1447.196741375288
+48,Graded polynomial ridge,40,Air-Water,1066.2103892740872
+48,Graded polynomial ridge,188,Air-Water,12825.630484534202
+48,Graded polynomial ridge,81,Air-Water,2383.703671221909
+48,Graded polynomial ridge,201,Air-Water,16438.796916976786
+48,Graded polynomial ridge,126,Air-Water,3191.169165870587
+48,Graded polynomial ridge,127,Air-Water,3207.2483500847243
+48,Graded polynomial ridge,21,Air-Water,1107.573044760067
+48,Graded polynomial ridge,169,Air-Water,4553.93519456837
+48,Graded polynomial ridge,199,Air-Water,14905.911839183664
+48,Graded polynomial ridge,65,Air-Water,869.6387283929822
+48,Graded polynomial ridge,35,Air-Water,1155.9137128859052
+48,Graded polynomial ridge,161,Air-Water,7464.65064279123
+48,Graded polynomial ridge,91,Air-Water,1092.9413981262726
+49,Graded polynomial ridge,268,Air-0.5%Surfactant,678.7578114365042
+49,Graded polynomial ridge,388,Air-0.5%Surfactant,5151.7542482599965
+49,Graded polynomial ridge,288,Air-0.5%Surfactant,1019.768629271188
+49,Graded polynomial ridge,382,Air-0.5%Surfactant,4944.41051085815
+49,Graded polynomial ridge,387,Air-0.5%Surfactant,4943.633833685657
+49,Graded polynomial ridge,444,Air-0.5%Surfactant,16105.9424009661
+49,Graded polynomial ridge,365,Air-0.5%Surfactant,1494.3080608684963
+49,Graded polynomial ridge,299,Air-0.5%Surfactant,288.61191761769226
+49,Graded polynomial ridge,276,Air-0.5%Surfactant,1126.799900477645
+49,Graded polynomial ridge,366,Air-0.5%Surfactant,2172.1819364632765
+49,Graded polynomial ridge,412,Air-0.5%Surfactant,10254.267857869903
+49,Graded polynomial ridge,264,Air-0.5%Surfactant,1063.3907185491576
+49,Graded polynomial ridge,351,Air-0.5%Surfactant,782.4380989862668
+49,Graded polynomial ridge,449,Air-0.5%Surfactant,21006.828818804686
+49,Graded polynomial ridge,341,Air-0.5%Surfactant,2181.6775366943784
+49,Graded polynomial ridge,408,Air-0.5%Surfactant,9052.30117178015
+49,Graded polynomial ridge,284,Air-0.5%Surfactant,1815.8038897595566
+49,Graded polynomial ridge,311,Air-0.5%Surfactant,3820.1479959432927
+49,Graded polynomial ridge,434,Air-0.5%Surfactant,15189.944341380487
+49,Graded polynomial ridge,438,Air-0.5%Surfactant,16733.7246627362
+49,Graded polynomial ridge,279,Air-0.5%Surfactant,1322.7488676204168
+49,Graded polynomial ridge,256,Air-0.5%Surfactant,245.30257961639552
+49,Graded polynomial ridge,385,Air-0.5%Surfactant,5307.452813409491
+49,Graded polynomial ridge,258,Air-0.5%Surfactant,1473.0440626844609
+49,Graded polynomial ridge,286,Air-0.5%Surfactant,176.20501633437644
+49,Graded polynomial ridge,355,Air-0.5%Surfactant,2733.1383050948257
+49,Graded polynomial ridge,242,Air-0.5%Surfactant,135.73105324432788
+49,Graded polynomial ridge,396,Air-0.5%Surfactant,7243.744328292752
+49,Graded polynomial ridge,362,Air-0.5%Surfactant,3155.5919481736487
+49,Graded polynomial ridge,328,Air-0.5%Surfactant,1958.9549199175542
+49,Graded polynomial ridge,394,Air-0.5%Surfactant,6335.597160431094
+49,Graded polynomial ridge,261,Air-0.5%Surfactant,304.5668126623025
+49,Graded polynomial ridge,406,Air-0.5%Surfactant,7442.436992236014
+49,Graded polynomial ridge,275,Air-0.5%Surfactant,850.8472125172123
+49,Graded polynomial ridge,250,Air-0.5%Surfactant,743.7528049590829
+49,Graded polynomial ridge,780,Air-25%CaBr2-0.004%Surfactant,484.82657291577345
+49,Graded polynomial ridge,801,Air-25%CaBr2-0.004%Surfactant,3445.842588620711
+49,Graded polynomial ridge,735,Air-25%CaBr2-0.004%Surfactant,1731.694436559309
+49,Graded polynomial ridge,932,Air-25%CaBr2-0.004%Surfactant,22120.054047097725
+49,Graded polynomial ridge,756,Air-25%CaBr2-0.004%Surfactant,1391.6357950172442
+49,Graded polynomial ridge,834,Air-25%CaBr2-0.004%Surfactant,2886.6678002113777
+49,Graded polynomial ridge,886,Air-25%CaBr2-0.004%Surfactant,10240.450536999339
+49,Graded polynomial ridge,704,Air-25%CaBr2-0.004%Surfactant,533.9518601700324
+49,Graded polynomial ridge,781,Air-25%CaBr2-0.004%Surfactant,1101.0042247164768
+49,Graded polynomial ridge,736,Air-25%CaBr2-0.004%Surfactant,1369.1440735404865
+49,Graded polynomial ridge,898,Air-25%CaBr2-0.004%Surfactant,12726.45714375708
+49,Graded polynomial ridge,813,Air-25%CaBr2-0.004%Surfactant,4039.406332257089
+49,Graded polynomial ridge,731,Air-25%CaBr2-0.004%Surfactant,1362.8144422375208
+49,Graded polynomial ridge,812,Air-25%CaBr2-0.004%Surfactant,3963.5538548395575
+49,Graded polynomial ridge,906,Air-25%CaBr2-0.004%Surfactant,22265.30261757288
+49,Graded polynomial ridge,720,Air-25%CaBr2-0.004%Surfactant,1448.7134869667732
+49,Graded polynomial ridge,890,Air-25%CaBr2-0.004%Surfactant,15694.01433561293
+49,Graded polynomial ridge,902,Air-25%CaBr2-0.004%Surfactant,19217.080119909497
+49,Graded polynomial ridge,795,Air-25%CaBr2-0.004%Surfactant,2093.612707937672
+49,Graded polynomial ridge,925,Air-25%CaBr2-0.004%Surfactant,27392.624661157643
+49,Graded polynomial ridge,894,Air-25%CaBr2-0.004%Surfactant,17765.562294295298
+49,Graded polynomial ridge,775,Air-25%CaBr2-0.004%Surfactant,2585.748393457605
+49,Graded polynomial ridge,876,Air-25%CaBr2-0.004%Surfactant,11732.448686861384
+49,Graded polynomial ridge,816,Air-25%CaBr2-0.004%Surfactant,3235.1941719103315
+49,Graded polynomial ridge,919,Air-25%CaBr2-0.004%Surfactant,13348.150293493467
+49,Graded polynomial ridge,905,Air-25%CaBr2-0.004%Surfactant,22315.59341129258
+49,Graded polynomial ridge,782,Air-25%CaBr2-0.004%Surfactant,1853.712761403856
+49,Graded polynomial ridge,806,Air-25%CaBr2-0.004%Surfactant,816.9618359600714
+49,Graded polynomial ridge,764,Air-25%CaBr2-0.004%Surfactant,1519.3517753203712
+49,Graded polynomial ridge,914,Air-25%CaBr2-0.004%Surfactant,23108.6704186552
+49,Graded polynomial ridge,807,Air-25%CaBr2-0.004%Surfactant,1497.5267520617717
+49,Graded polynomial ridge,830,Air-25%CaBr2-0.004%Surfactant,3714.1024950082174
+49,Graded polynomial ridge,734,Air-25%CaBr2-0.004%Surfactant,1788.1511066047701
+49,Graded polynomial ridge,703,Air-25%CaBr2-0.004%Surfactant,36.346835727264434
+49,Graded polynomial ridge,839,Air-25%CaBr2-0.004%Surfactant,4937.929487102713
+49,Graded polynomial ridge,693,Air-30%Glycerin ,30682.102606266693
+49,Graded polynomial ridge,546,Air-30%Glycerin ,406.940240360862
+49,Graded polynomial ridge,607,Air-30%Glycerin ,3833.5598401667203
+49,Graded polynomial ridge,517,Air-30%Glycerin ,609.347938493735
+49,Graded polynomial ridge,508,Air-30%Glycerin ,208.5039093357408
+49,Graded polynomial ridge,522,Air-30%Glycerin ,970.3857770222762
+49,Graded polynomial ridge,657,Air-30%Glycerin ,16194.82348808394
+49,Graded polynomial ridge,663,Air-30%Glycerin ,11557.5406599741
+49,Graded polynomial ridge,615,Air-30%Glycerin ,5887.4932864610455
+49,Graded polynomial ridge,486,Air-30%Glycerin ,637.1898053388709
+49,Graded polynomial ridge,683,Air-30%Glycerin ,26255.099398587274
+49,Graded polynomial ridge,638,Air-30%Glycerin ,7045.9446261667545
+49,Graded polynomial ridge,592,Air-30%Glycerin ,3764.4729682242482
+49,Graded polynomial ridge,602,Air-30%Glycerin ,3765.1108778419093
+49,Graded polynomial ridge,574,Air-30%Glycerin ,2102.686990271282
+49,Graded polynomial ridge,646,Air-30%Glycerin ,13243.651565624867
+49,Graded polynomial ridge,689,Air-30%Glycerin ,24326.927038018996
+49,Graded polynomial ridge,609,Air-30%Glycerin ,3885.541301861241
+49,Graded polynomial ridge,611,Air-30%Glycerin ,2668.8911161602878
+49,Graded polynomial ridge,601,Air-30%Glycerin ,3337.6657478791703
+49,Graded polynomial ridge,692,Air-30%Glycerin ,28725.92140312621
+49,Graded polynomial ridge,490,Air-30%Glycerin ,-178.04667692809326
+49,Graded polynomial ridge,685,Air-30%Glycerin ,15178.514586558376
+49,Graded polynomial ridge,496,Air-30%Glycerin ,436.55051045359977
+49,Graded polynomial ridge,524,Air-30%Glycerin ,1575.4818539506214
+49,Graded polynomial ridge,603,Air-30%Glycerin ,4049.3480620056453
+49,Graded polynomial ridge,655,Air-30%Glycerin ,14766.134739383617
+49,Graded polynomial ridge,487,Air-30%Glycerin ,597.0349619947513
+49,Graded polynomial ridge,532,Air-30%Glycerin ,2843.77941416199
+49,Graded polynomial ridge,575,Air-30%Glycerin ,2615.4813514433386
+49,Graded polynomial ridge,599,Air-30%Glycerin ,1968.3555870955229
+49,Graded polynomial ridge,510,Air-30%Glycerin ,1038.47369480439
+49,Graded polynomial ridge,659,Air-30%Glycerin ,17148.864258923946
+49,Graded polynomial ridge,677,Air-30%Glycerin ,18687.017152904187
+49,Graded polynomial ridge,536,Air-30%Glycerin ,1651.167853053228
+49,Graded polynomial ridge,1113,Air-75%CaBr2-0.02%Surfactant,19389.125914360007
+49,Graded polynomial ridge,1096,Air-75%CaBr2-0.02%Surfactant,10715.076130245092
+49,Graded polynomial ridge,1106,Air-75%CaBr2-0.02%Surfactant,7735.157738515405
+49,Graded polynomial ridge,1030,Air-75%CaBr2-0.02%Surfactant,2634.5861867217022
+49,Graded polynomial ridge,1074,Air-75%CaBr2-0.02%Surfactant,6770.096213269014
+49,Graded polynomial ridge,1164,Air-75%CaBr2-0.02%Surfactant,20819.238936559155
+49,Graded polynomial ridge,1068,Air-75%CaBr2-0.02%Surfactant,2831.113065564051
+49,Graded polynomial ridge,1136,Air-75%CaBr2-0.02%Surfactant,25595.7881378173
+49,Graded polynomial ridge,1168,Air-75%CaBr2-0.02%Surfactant,35908.02769516328
+49,Graded polynomial ridge,1118,Air-75%CaBr2-0.02%Surfactant,8292.149346428469
+49,Graded polynomial ridge,1129,Air-75%CaBr2-0.02%Surfactant,25156.447417951753
+49,Graded polynomial ridge,1062,Air-75%CaBr2-0.02%Surfactant,5641.228115152273
+49,Graded polynomial ridge,1107,Air-75%CaBr2-0.02%Surfactant,10154.893823011169
+49,Graded polynomial ridge,965,Air-75%CaBr2-0.02%Surfactant,623.5187658611032
+49,Graded polynomial ridge,1016,Air-75%CaBr2-0.02%Surfactant,1275.4396734238633
+49,Graded polynomial ridge,998,Air-75%CaBr2-0.02%Surfactant,1519.133277868237
+49,Graded polynomial ridge,970,Air-75%CaBr2-0.02%Surfactant,1523.5219896889046
+49,Graded polynomial ridge,1038,Air-75%CaBr2-0.02%Surfactant,3052.717931311083
+49,Graded polynomial ridge,971,Air-75%CaBr2-0.02%Surfactant,898.7401089267038
+49,Graded polynomial ridge,1042,Air-75%CaBr2-0.02%Surfactant,2011.9868281604213
+49,Graded polynomial ridge,1147,Air-75%CaBr2-0.02%Surfactant,28462.66733821219
+49,Graded polynomial ridge,1057,Air-75%CaBr2-0.02%Surfactant,4361.754756079594
+49,Graded polynomial ridge,1110,Air-75%CaBr2-0.02%Surfactant,15550.24103307677
+49,Graded polynomial ridge,967,Air-75%CaBr2-0.02%Surfactant,1524.5076409840158
+49,Graded polynomial ridge,1019,Air-75%CaBr2-0.02%Surfactant,3472.9425710675687
+49,Graded polynomial ridge,1067,Air-75%CaBr2-0.02%Surfactant,1413.7854000925408
+49,Graded polynomial ridge,1005,Air-75%CaBr2-0.02%Surfactant,2486.5668484381185
+49,Graded polynomial ridge,1132,Air-75%CaBr2-0.02%Surfactant,16429.52907333159
+49,Graded polynomial ridge,962,Air-75%CaBr2-0.02%Surfactant,-1849.251761654832
+49,Graded polynomial ridge,1089,Air-75%CaBr2-0.02%Surfactant,10133.013866932184
+49,Graded polynomial ridge,1162,Air-75%CaBr2-0.02%Surfactant,44215.84835290063
+49,Graded polynomial ridge,1105,Air-75%CaBr2-0.02%Surfactant,5931.1004854412795
+49,Graded polynomial ridge,951,Air-75%CaBr2-0.02%Surfactant,-447.50807354909716
+49,Graded polynomial ridge,944,Air-75%CaBr2-0.02%Surfactant,342.1756711104476
+49,Graded polynomial ridge,1044,Air-75%CaBr2-0.02%Surfactant,3880.6193698303473
+49,Graded polynomial ridge,163,Air-Water,8089.699940799704
+49,Graded polynomial ridge,112,Air-Water,3124.221755731403
+49,Graded polynomial ridge,38,Air-Water,4096.965621530034
+49,Graded polynomial ridge,111,Air-Water,3322.9559786264485
+49,Graded polynomial ridge,215,Air-Water,21608.11242566464
+49,Graded polynomial ridge,24,Air-Water,2074.3276695444138
+49,Graded polynomial ridge,29,Air-Water,1533.9390235376677
+49,Graded polynomial ridge,133,Air-Water,3279.9195557685644
+49,Graded polynomial ridge,59,Air-Water,2128.299535104443
+49,Graded polynomial ridge,77,Air-Water,4421.431602803245
+49,Graded polynomial ridge,1,Air-Water,658.7916495307605
+49,Graded polynomial ridge,166,Air-Water,7860.82699435907
+49,Graded polynomial ridge,30,Air-Water,1664.6743254091102
+49,Graded polynomial ridge,44,Air-Water,1942.8353190239113
+49,Graded polynomial ridge,188,Air-Water,12823.670442181075
+49,Graded polynomial ridge,217,Air-Water,11586.531756769604
+49,Graded polynomial ridge,201,Air-Water,16469.675797375334
+49,Graded polynomial ridge,152,Air-Water,5689.667244303108
+49,Graded polynomial ridge,53,Air-Water,1169.5156164093228
+49,Graded polynomial ridge,31,Air-Water,1701.468981676764
+49,Graded polynomial ridge,153,Air-Water,5544.91744054561
+49,Graded polynomial ridge,43,Air-Water,1884.58533526475
+49,Graded polynomial ridge,126,Air-Water,3239.739298390434
+49,Graded polynomial ridge,14,Air-Water,780.3241902502411
+49,Graded polynomial ridge,132,Air-Water,2773.465543323229
+49,Graded polynomial ridge,191,Air-Water,14015.401071694561
+49,Graded polynomial ridge,56,Air-Water,2110.441268051751
+49,Graded polynomial ridge,80,Air-Water,1974.0907150463995
+49,Graded polynomial ridge,81,Air-Water,2343.5473729387822
+49,Graded polynomial ridge,58,Air-Water,2189.57812904359
+49,Graded polynomial ridge,148,Air-Water,5545.6941177181025
+49,Graded polynomial ridge,158,Air-Water,5329.002618237253
+49,Graded polynomial ridge,39,Air-Water,669.1857431918245
+49,Graded polynomial ridge,37,Air-Water,2239.4020589237784
+49,Graded polynomial ridge,198,Air-Water,13808.929980946747
+50,Graded polynomial ridge,381,Air-0.5%Surfactant,4577.318648966337
+50,Graded polynomial ridge,276,Air-0.5%Surfactant,1115.0337693214003
+50,Graded polynomial ridge,411,Air-0.5%Surfactant,10163.530968710485
+50,Graded polynomial ridge,390,Air-0.5%Surfactant,2819.000729653057
+50,Graded polynomial ridge,241,Air-0.5%Surfactant,389.3714209796498
+50,Graded polynomial ridge,439,Air-0.5%Surfactant,16506.217753150286
+50,Graded polynomial ridge,396,Air-0.5%Surfactant,7141.604968096311
+50,Graded polynomial ridge,386,Air-0.5%Surfactant,5151.01436981423
+50,Graded polynomial ridge,368,Air-0.5%Surfactant,3075.4324123540605
+50,Graded polynomial ridge,353,Air-0.5%Surfactant,2004.235320610682
+50,Graded polynomial ridge,270,Air-0.5%Surfactant,668.2587965517114
+50,Graded polynomial ridge,318,Air-0.5%Surfactant,2169.030684006531
+50,Graded polynomial ridge,288,Air-0.5%Surfactant,1027.3753739445665
+50,Graded polynomial ridge,252,Air-0.5%Surfactant,817.4282432060922
+50,Graded polynomial ridge,357,Air-0.5%Surfactant,3063.625261528061
+50,Graded polynomial ridge,395,Air-0.5%Surfactant,6774.590622417666
+50,Graded polynomial ridge,343,Air-0.5%Surfactant,2685.0751629479864
+50,Graded polynomial ridge,337,Air-0.5%Surfactant,4141.209658061663
+50,Graded polynomial ridge,301,Air-0.5%Surfactant,1217.4247031800855
+50,Graded polynomial ridge,364,Air-0.5%Surfactant,1039.43782202122
+50,Graded polynomial ridge,463,Air-0.5%Surfactant,15767.290198114313
+50,Graded polynomial ridge,346,Air-0.5%Surfactant,2574.829878242347
+50,Graded polynomial ridge,289,Air-0.5%Surfactant,1331.7003738152275
+50,Graded polynomial ridge,404,Air-0.5%Surfactant,4949.968073962752
+50,Graded polynomial ridge,297,Air-0.5%Surfactant,1964.2277963662555
+50,Graded polynomial ridge,427,Air-0.5%Surfactant,13014.985323030744
+50,Graded polynomial ridge,407,Air-0.5%Surfactant,8177.96976642343
+50,Graded polynomial ridge,426,Air-0.5%Surfactant,13105.630951810937
+50,Graded polynomial ridge,394,Air-0.5%Surfactant,6263.231462576398
+50,Graded polynomial ridge,355,Air-0.5%Surfactant,2774.2270162264244
+50,Graded polynomial ridge,392,Air-0.5%Surfactant,4724.734429422845
+50,Graded polynomial ridge,361,Air-0.5%Surfactant,2739.4421545787236
+50,Graded polynomial ridge,256,Air-0.5%Surfactant,182.4972676970632
+50,Graded polynomial ridge,383,Air-0.5%Surfactant,5172.0419596270585
+50,Graded polynomial ridge,375,Air-0.5%Surfactant,3599.3160752399644
+50,Graded polynomial ridge,741,Air-25%CaBr2-0.004%Surfactant,-2.6987818668380594
+50,Graded polynomial ridge,821,Air-25%CaBr2-0.004%Surfactant,2700.482442775669
+50,Graded polynomial ridge,835,Air-25%CaBr2-0.004%Surfactant,3725.4584183981146
+50,Graded polynomial ridge,846,Air-25%CaBr2-0.004%Surfactant,3371.690166511918
+50,Graded polynomial ridge,844,Air-25%CaBr2-0.004%Surfactant,4946.611046632181
+50,Graded polynomial ridge,748,Air-25%CaBr2-0.004%Surfactant,2078.3524609916763
+50,Graded polynomial ridge,781,Air-25%CaBr2-0.004%Surfactant,1165.9280300977098
+50,Graded polynomial ridge,732,Air-25%CaBr2-0.004%Surfactant,1565.3504599907458
+50,Graded polynomial ridge,872,Air-25%CaBr2-0.004%Surfactant,6388.3433185826425
+50,Graded polynomial ridge,866,Air-25%CaBr2-0.004%Surfactant,10508.891936291988
+50,Graded polynomial ridge,718,Air-25%CaBr2-0.004%Surfactant,1012.7588164534209
+50,Graded polynomial ridge,764,Air-25%CaBr2-0.004%Surfactant,1524.824113978035
+50,Graded polynomial ridge,928,Air-25%CaBr2-0.004%Surfactant,31758.918842129555
+50,Graded polynomial ridge,737,Air-25%CaBr2-0.004%Surfactant,902.3380622606803
+50,Graded polynomial ridge,803,Air-25%CaBr2-0.004%Surfactant,2874.0525267019802
+50,Graded polynomial ridge,914,Air-25%CaBr2-0.004%Surfactant,22503.763550342665
+50,Graded polynomial ridge,745,Air-25%CaBr2-0.004%Surfactant,1885.1502638394709
+50,Graded polynomial ridge,774,Air-25%CaBr2-0.004%Surfactant,2874.91540099209
+50,Graded polynomial ridge,900,Air-25%CaBr2-0.004%Surfactant,16170.015373931157
+50,Graded polynomial ridge,850,Air-25%CaBr2-0.004%Surfactant,6749.052214737992
+50,Graded polynomial ridge,877,Air-25%CaBr2-0.004%Surfactant,12345.482113849992
+50,Graded polynomial ridge,859,Air-25%CaBr2-0.004%Surfactant,4788.5800734506975
+50,Graded polynomial ridge,879,Air-25%CaBr2-0.004%Surfactant,13715.602677054912
+50,Graded polynomial ridge,875,Air-25%CaBr2-0.004%Surfactant,10638.961568880253
+50,Graded polynomial ridge,802,Air-25%CaBr2-0.004%Surfactant,3150.4729255509333
+50,Graded polynomial ridge,740,Air-25%CaBr2-0.004%Surfactant,1860.725971869633
+50,Graded polynomial ridge,787,Air-25%CaBr2-0.004%Surfactant,3280.294245294806
+50,Graded polynomial ridge,786,Air-25%CaBr2-0.004%Surfactant,3248.341058238523
+50,Graded polynomial ridge,826,Air-25%CaBr2-0.004%Surfactant,4528.381382031621
+50,Graded polynomial ridge,854,Air-25%CaBr2-0.004%Surfactant,7423.195654688432
+50,Graded polynomial ridge,924,Air-25%CaBr2-0.004%Surfactant,25061.004592257745
+50,Graded polynomial ridge,913,Air-25%CaBr2-0.004%Surfactant,21108.33854903954
+50,Graded polynomial ridge,749,Air-25%CaBr2-0.004%Surfactant,1755.52786573274
+50,Graded polynomial ridge,915,Air-25%CaBr2-0.004%Surfactant,23661.183054307607
+50,Graded polynomial ridge,761,Air-25%CaBr2-0.004%Surfactant,2474.3670591860096
+50,Graded polynomial ridge,617,Air-30%Glycerin ,6665.219961382088
+50,Graded polynomial ridge,601,Air-30%Glycerin ,3522.2664181770274
+50,Graded polynomial ridge,616,Air-30%Glycerin ,6389.18448409847
+50,Graded polynomial ridge,624,Air-30%Glycerin ,4385.884399558373
+50,Graded polynomial ridge,479,Air-30%Glycerin ,-37.84173291687858
+50,Graded polynomial ridge,599,Air-30%Glycerin ,2225.8852621750666
+50,Graded polynomial ridge,552,Air-30%Glycerin ,2622.6521750662805
+50,Graded polynomial ridge,691,Air-30%Glycerin ,26730.7212160217
+50,Graded polynomial ridge,600,Air-30%Glycerin ,2964.0520438206704
+50,Graded polynomial ridge,591,Air-30%Glycerin ,3847.2148703339776
+50,Graded polynomial ridge,587,Air-30%Glycerin ,2619.7902784925673
+50,Graded polynomial ridge,545,Air-30%Glycerin ,2956.6177237955253
+50,Graded polynomial ridge,638,Air-30%Glycerin ,7101.014616282163
+50,Graded polynomial ridge,676,Air-30%Glycerin ,16281.573401959644
+50,Graded polynomial ridge,546,Air-30%Glycerin ,661.9046981448533
+50,Graded polynomial ridge,596,Air-30%Glycerin ,3415.0142803947515
+50,Graded polynomial ridge,529,Air-30%Glycerin ,1064.5406559133773
+50,Graded polynomial ridge,646,Air-30%Glycerin ,12966.771281539888
+50,Graded polynomial ridge,586,Air-30%Glycerin ,1925.5945838327832
+50,Graded polynomial ridge,475,Air-30%Glycerin ,161.15156501408427
+50,Graded polynomial ridge,557,Air-30%Glycerin ,2176.369944996745
+50,Graded polynomial ridge,677,Air-30%Glycerin ,18223.37409226449
+50,Graded polynomial ridge,649,Air-30%Glycerin ,12779.175536862138
+50,Graded polynomial ridge,563,Air-30%Glycerin ,2778.708297793924
+50,Graded polynomial ridge,697,Air-30%Glycerin ,20405.816468711342
+50,Graded polynomial ridge,530,Air-30%Glycerin ,968.6277067342099
+50,Graded polynomial ridge,568,Air-30%Glycerin ,2406.516771297406
+50,Graded polynomial ridge,525,Air-30%Glycerin ,1823.6124329284069
+50,Graded polynomial ridge,577,Air-30%Glycerin ,3340.9284038007177
+50,Graded polynomial ridge,605,Air-30%Glycerin ,4369.32119762579
+50,Graded polynomial ridge,669,Air-30%Glycerin ,19353.703581592854
+50,Graded polynomial ridge,531,Air-30%Glycerin ,1401.3034089422013
+50,Graded polynomial ridge,634,Air-30%Glycerin ,9375.587372450236
+50,Graded polynomial ridge,612,Air-30%Glycerin ,3696.4798646563336
+50,Graded polynomial ridge,628,Air-30%Glycerin ,8211.708062510752
+50,Graded polynomial ridge,1034,Air-75%CaBr2-0.02%Surfactant,4542.517355233538
+50,Graded polynomial ridge,1117,Air-75%CaBr2-0.02%Surfactant,18935.789722478727
+50,Graded polynomial ridge,1156,Air-75%CaBr2-0.02%Surfactant,26939.9219792262
+50,Graded polynomial ridge,947,Air-75%CaBr2-0.02%Surfactant,-1996.5948179789482
+50,Graded polynomial ridge,1006,Air-75%CaBr2-0.02%Surfactant,2846.7552282343786
+50,Graded polynomial ridge,1164,Air-75%CaBr2-0.02%Surfactant,20676.223555278495
+50,Graded polynomial ridge,1035,Air-75%CaBr2-0.02%Surfactant,4586.745270919431
+50,Graded polynomial ridge,1150,Air-75%CaBr2-0.02%Surfactant,34561.30516218298
+50,Graded polynomial ridge,973,Air-75%CaBr2-0.02%Surfactant,-624.4361363045037
+50,Graded polynomial ridge,1068,Air-75%CaBr2-0.02%Surfactant,2915.363031794308
+50,Graded polynomial ridge,1077,Air-75%CaBr2-0.02%Surfactant,5340.879705009641
+50,Graded polynomial ridge,1104,Air-75%CaBr2-0.02%Surfactant,13891.146096642948
+50,Graded polynomial ridge,1086,Air-75%CaBr2-0.02%Surfactant,9948.86836148718
+50,Graded polynomial ridge,1125,Air-75%CaBr2-0.02%Surfactant,21822.10506447961
+50,Graded polynomial ridge,1126,Air-75%CaBr2-0.02%Surfactant,23846.8544502451
+50,Graded polynomial ridge,1146,Air-75%CaBr2-0.02%Surfactant,25383.6460134937
+50,Graded polynomial ridge,1149,Air-75%CaBr2-0.02%Surfactant,31440.67921116432
+50,Graded polynomial ridge,972,Air-75%CaBr2-0.02%Surfactant,-84.82585918308096
+50,Graded polynomial ridge,1009,Air-75%CaBr2-0.02%Surfactant,3241.783525666636
+50,Graded polynomial ridge,951,Air-75%CaBr2-0.02%Surfactant,-781.928427930958
+50,Graded polynomial ridge,1143,Air-75%CaBr2-0.02%Surfactant,16355.530868579786
+50,Graded polynomial ridge,993,Air-75%CaBr2-0.02%Surfactant,2314.378803406673
+50,Graded polynomial ridge,968,Air-75%CaBr2-0.02%Surfactant,1466.5335847439662
+50,Graded polynomial ridge,1107,Air-75%CaBr2-0.02%Surfactant,10249.923564884508
+50,Graded polynomial ridge,1011,Air-75%CaBr2-0.02%Surfactant,2052.6524717205534
+50,Graded polynomial ridge,1057,Air-75%CaBr2-0.02%Surfactant,4369.389538877729
+50,Graded polynomial ridge,969,Air-75%CaBr2-0.02%Surfactant,1537.5003157908627
+50,Graded polynomial ridge,987,Air-75%CaBr2-0.02%Surfactant,-38.35020094625373
+50,Graded polynomial ridge,1066,Air-75%CaBr2-0.02%Surfactant,462.4759453905484
+50,Graded polynomial ridge,1023,Air-75%CaBr2-0.02%Surfactant,3433.6839827652643
+50,Graded polynomial ridge,1139,Air-75%CaBr2-0.02%Surfactant,30337.94452922497
+50,Graded polynomial ridge,1007,Air-75%CaBr2-0.02%Surfactant,3160.502459956484
+50,Graded polynomial ridge,946,Air-75%CaBr2-0.02%Surfactant,-1472.0053821725614
+50,Graded polynomial ridge,1005,Air-75%CaBr2-0.02%Surfactant,2364.7922733328687
+50,Graded polynomial ridge,1072,Air-75%CaBr2-0.02%Surfactant,6153.157189117912
+50,Graded polynomial ridge,55,Air-Water,2033.6142208620763
+50,Graded polynomial ridge,105,Air-Water,1922.974712718117
+50,Graded polynomial ridge,0,Air-Water,372.72936845978
+50,Graded polynomial ridge,233,Air-Water,29923.70925793744
+50,Graded polynomial ridge,225,Air-Water,25138.468620455304
+50,Graded polynomial ridge,23,Air-Water,1107.4046264710864
+50,Graded polynomial ridge,142,Air-Water,5530.917256880344
+50,Graded polynomial ridge,117,Air-Water,1577.9776137883368
+50,Graded polynomial ridge,22,Air-Water,884.4111147439121
+50,Graded polynomial ridge,94,Air-Water,2700.272993722552
+50,Graded polynomial ridge,224,Air-Water,23471.846027482665
+50,Graded polynomial ridge,114,Air-Water,3118.558862770223
+50,Graded polynomial ridge,2,Air-Water,986.8024379912744
+50,Graded polynomial ridge,3,Air-Water,1179.45213787736
+50,Graded polynomial ridge,118,Air-Water,2089.215606617395
+50,Graded polynomial ridge,201,Air-Water,16142.641513728513
+50,Graded polynomial ridge,32,Air-Water,1742.632641785548
+50,Graded polynomial ridge,182,Air-Water,6003.3603325558615
+50,Graded polynomial ridge,61,Air-Water,1779.0910990723535
+50,Graded polynomial ridge,173,Air-Water,8879.88361347028
+50,Graded polynomial ridge,197,Air-Water,12295.026286312146
+50,Graded polynomial ridge,47,Air-Water,1664.250803532594
+50,Graded polynomial ridge,138,Air-Water,4017.643074028797
+50,Graded polynomial ridge,153,Air-Water,5775.606151731621
+50,Graded polynomial ridge,145,Air-Water,4105.489654651224
+50,Graded polynomial ridge,229,Air-Water,16469.20404516116
+50,Graded polynomial ridge,101,Air-Water,2805.2275893878
+50,Graded polynomial ridge,141,Air-Water,4301.229922286813
+50,Graded polynomial ridge,210,Air-Water,16445.040598825075
+50,Graded polynomial ridge,113,Air-Water,3072.4099362742945
+50,Graded polynomial ridge,147,Air-Water,5279.2324960131855
+50,Graded polynomial ridge,146,Air-Water,4775.0815505427545
+50,Graded polynomial ridge,157,Air-Water,4358.1382676658295
+50,Graded polynomial ridge,167,Air-Water,8188.810278123093
+50,Graded polynomial ridge,209,Air-Water,14934.862958737665
+51,Graded polynomial ridge,245,Air-0.5%Surfactant,1208.8656865757341
+51,Graded polynomial ridge,466,Air-0.5%Surfactant,22437.01451903627
+51,Graded polynomial ridge,287,Air-0.5%Surfactant,619.6364538376985
+51,Graded polynomial ridge,370,Air-0.5%Surfactant,3289.3275536006877
+51,Graded polynomial ridge,460,Air-0.5%Surfactant,24960.612391174815
+51,Graded polynomial ridge,380,Air-0.5%Surfactant,3956.6566670712277
+51,Graded polynomial ridge,416,Air-0.5%Surfactant,5308.229094911123
+51,Graded polynomial ridge,269,Air-0.5%Surfactant,455.6383119429695
+51,Graded polynomial ridge,421,Air-0.5%Surfactant,11336.265200102234
+51,Graded polynomial ridge,409,Air-0.5%Surfactant,9407.522347157377
+51,Graded polynomial ridge,257,Air-0.5%Surfactant,435.2401694400098
+51,Graded polynomial ridge,319,Air-0.5%Surfactant,2050.7279816246087
+51,Graded polynomial ridge,315,Air-0.5%Surfactant,1728.4801285632482
+51,Graded polynomial ridge,275,Air-0.5%Surfactant,901.2205743618845
+51,Graded polynomial ridge,353,Air-0.5%Surfactant,1910.7910180252695
+51,Graded polynomial ridge,299,Air-0.5%Surfactant,338.1081269799642
+51,Graded polynomial ridge,410,Air-0.5%Surfactant,9776.56534718364
+51,Graded polynomial ridge,322,Air-0.5%Surfactant,1691.1816170135214
+51,Graded polynomial ridge,440,Air-0.5%Surfactant,8831.391913770834
+51,Graded polynomial ridge,278,Air-0.5%Surfactant,1346.4166481476614
+51,Graded polynomial ridge,430,Air-0.5%Surfactant,10158.359828437679
+51,Graded polynomial ridge,385,Air-0.5%Surfactant,5191.292508986788
+51,Graded polynomial ridge,398,Air-0.5%Surfactant,7526.650046353767
+51,Graded polynomial ridge,406,Air-0.5%Surfactant,7327.593580504816
+51,Graded polynomial ridge,357,Air-0.5%Surfactant,2945.010458293515
+51,Graded polynomial ridge,241,Air-0.5%Surfactant,487.5947377535045
+51,Graded polynomial ridge,301,Air-0.5%Surfactant,1210.7970762324458
+51,Graded polynomial ridge,254,Air-0.5%Surfactant,726.21240906639
+51,Graded polynomial ridge,372,Air-0.5%Surfactant,3167.745230503504
+51,Graded polynomial ridge,404,Air-0.5%Surfactant,4919.34371536941
+51,Graded polynomial ridge,428,Air-0.5%Surfactant,6947.918909926226
+51,Graded polynomial ridge,392,Air-0.5%Surfactant,4646.8111270943145
+51,Graded polynomial ridge,336,Air-0.5%Surfactant,2618.2619607030156
+51,Graded polynomial ridge,366,Air-0.5%Surfactant,2130.0700059840287
+51,Graded polynomial ridge,294,Air-0.5%Surfactant,1205.5451898393756
+51,Graded polynomial ridge,736,Air-25%CaBr2-0.004%Surfactant,1376.5078298226804
+51,Graded polynomial ridge,897,Air-25%CaBr2-0.004%Surfactant,10344.843692737044
+51,Graded polynomial ridge,710,Air-25%CaBr2-0.004%Surfactant,659.9290829658297
+51,Graded polynomial ridge,790,Air-25%CaBr2-0.004%Surfactant,2254.9482269037953
+51,Graded polynomial ridge,905,Air-25%CaBr2-0.004%Surfactant,22007.21064729809
+51,Graded polynomial ridge,900,Air-25%CaBr2-0.004%Surfactant,16308.817571118965
+51,Graded polynomial ridge,704,Air-25%CaBr2-0.004%Surfactant,764.5247497833586
+51,Graded polynomial ridge,828,Air-25%CaBr2-0.004%Surfactant,3881.355453702277
+51,Graded polynomial ridge,795,Air-25%CaBr2-0.004%Surfactant,2134.2436884232234
+51,Graded polynomial ridge,913,Air-25%CaBr2-0.004%Surfactant,21340.07273250499
+51,Graded polynomial ridge,810,Air-25%CaBr2-0.004%Surfactant,3431.3848648894746
+51,Graded polynomial ridge,832,Air-25%CaBr2-0.004%Surfactant,1233.230016338964
+51,Graded polynomial ridge,928,Air-25%CaBr2-0.004%Surfactant,31918.90634183687
+51,Graded polynomial ridge,845,Air-25%CaBr2-0.004%Surfactant,2242.886767049332
+51,Graded polynomial ridge,880,Air-25%CaBr2-0.004%Surfactant,13790.689884946802
+51,Graded polynomial ridge,819,Air-25%CaBr2-0.004%Surfactant,1045.2303020183076
+51,Graded polynomial ridge,725,Air-25%CaBr2-0.004%Surfactant,303.3600797914449
+51,Graded polynomial ridge,765,Air-25%CaBr2-0.004%Surfactant,1614.5123510211965
+51,Graded polynomial ridge,885,Air-25%CaBr2-0.004%Surfactant,8154.33502363502
+51,Graded polynomial ridge,899,Air-25%CaBr2-0.004%Surfactant,14615.562408181911
+51,Graded polynomial ridge,734,Air-25%CaBr2-0.004%Surfactant,1860.927151280714
+51,Graded polynomial ridge,726,Air-25%CaBr2-0.004%Surfactant,580.9469971258779
+51,Graded polynomial ridge,788,Air-25%CaBr2-0.004%Surfactant,2941.3567388250676
+51,Graded polynomial ridge,933,Air-25%CaBr2-0.004%Surfactant,24838.368180478195
+51,Graded polynomial ridge,826,Air-25%CaBr2-0.004%Surfactant,4361.138518861689
+51,Graded polynomial ridge,840,Air-25%CaBr2-0.004%Surfactant,4749.429228878917
+51,Graded polynomial ridge,806,Air-25%CaBr2-0.004%Surfactant,887.7298594457692
+51,Graded polynomial ridge,757,Air-25%CaBr2-0.004%Surfactant,1963.506154380807
+51,Graded polynomial ridge,857,Air-25%CaBr2-0.004%Surfactant,7135.247953367863
+51,Graded polynomial ridge,814,Air-25%CaBr2-0.004%Surfactant,3790.980694204297
+51,Graded polynomial ridge,741,Air-25%CaBr2-0.004%Surfactant,206.89578281762726
+51,Graded polynomial ridge,902,Air-25%CaBr2-0.004%Surfactant,18916.601615033444
+51,Graded polynomial ridge,874,Air-25%CaBr2-0.004%Surfactant,9365.094993894836
+51,Graded polynomial ridge,862,Air-25%CaBr2-0.004%Surfactant,8126.325582577803
+51,Graded polynomial ridge,867,Air-25%CaBr2-0.004%Surfactant,10286.187368600444
+51,Graded polynomial ridge,591,Air-30%Glycerin ,3673.0128057136844
+51,Graded polynomial ridge,622,Air-30%Glycerin ,6468.175335817597
+51,Graded polynomial ridge,573,Air-30%Glycerin ,1465.2842293923122
+51,Graded polynomial ridge,477,Air-30%Glycerin ,-691.6953093656365
+51,Graded polynomial ridge,565,Air-30%Glycerin ,2845.587512998643
+51,Graded polynomial ridge,589,Air-30%Glycerin ,3319.2547007059266
+51,Graded polynomial ridge,524,Air-30%Glycerin ,1572.5288710341651
+51,Graded polynomial ridge,531,Air-30%Glycerin ,1352.290992252151
+51,Graded polynomial ridge,557,Air-30%Glycerin ,2111.337746112204
+51,Graded polynomial ridge,490,Air-30%Glycerin ,-305.3371097673162
+51,Graded polynomial ridge,510,Air-30%Glycerin ,1065.393891221758
+51,Graded polynomial ridge,675,Air-30%Glycerin ,14674.14704129741
+51,Graded polynomial ridge,577,Air-30%Glycerin ,3159.1019441798935
+51,Graded polynomial ridge,686,Air-30%Glycerin ,17681.316939446253
+51,Graded polynomial ridge,637,Air-30%Glycerin ,6144.916347988034
+51,Graded polynomial ridge,596,Air-30%Glycerin ,3354.467725267769
+51,Graded polynomial ridge,550,Air-30%Glycerin ,2246.723688553728
+51,Graded polynomial ridge,529,Air-30%Glycerin ,921.9502360967538
+51,Graded polynomial ridge,471,Air-30%Glycerin ,224.3581244088663
+51,Graded polynomial ridge,644,Air-30%Glycerin ,12788.631291349702
+51,Graded polynomial ridge,651,Air-30%Glycerin ,9481.071301746506
+51,Graded polynomial ridge,507,Air-30%Glycerin ,-122.78758093480293
+51,Graded polynomial ridge,606,Air-30%Glycerin ,4054.9005607963127
+51,Graded polynomial ridge,653,Air-30%Glycerin ,12674.945080675869
+51,Graded polynomial ridge,473,Air-30%Glycerin ,314.99247412281153
+51,Graded polynomial ridge,522,Air-30%Glycerin ,1012.3401002010437
+51,Graded polynomial ridge,598,Air-30%Glycerin ,1411.2624193245676
+51,Graded polynomial ridge,487,Air-30%Glycerin ,580.070210675016
+51,Graded polynomial ridge,575,Air-30%Glycerin ,2616.682514849372
+51,Graded polynomial ridge,650,Air-30%Glycerin ,8167.713738049924
+51,Graded polynomial ridge,585,Air-30%Glycerin ,1144.4449677177117
+51,Graded polynomial ridge,677,Air-30%Glycerin ,18963.612299866516
+51,Graded polynomial ridge,698,Air-30%Glycerin ,23901.241486961
+51,Graded polynomial ridge,520,Air-30%Glycerin ,72.44614674386088
+51,Graded polynomial ridge,607,Air-30%Glycerin ,3759.443848759748
+51,Graded polynomial ridge,1090,Air-75%CaBr2-0.02%Surfactant,9109.057277325133
+51,Graded polynomial ridge,1065,Air-75%CaBr2-0.02%Surfactant,3813.488550030913
+51,Graded polynomial ridge,967,Air-75%CaBr2-0.02%Surfactant,1536.2718809828534
+51,Graded polynomial ridge,1058,Air-75%CaBr2-0.02%Surfactant,4786.4949747561095
+51,Graded polynomial ridge,1006,Air-75%CaBr2-0.02%Surfactant,2864.616574372779
+51,Graded polynomial ridge,1018,Air-75%CaBr2-0.02%Surfactant,2836.0933792600913
+51,Graded polynomial ridge,1135,Air-75%CaBr2-0.02%Surfactant,23303.59242421275
+51,Graded polynomial ridge,986,Air-75%CaBr2-0.02%Surfactant,-27.560971822046316
+51,Graded polynomial ridge,958,Air-75%CaBr2-0.02%Surfactant,80.62827324366333
+51,Graded polynomial ridge,960,Air-75%CaBr2-0.02%Surfactant,-1259.8991327609763
+51,Graded polynomial ridge,1127,Air-75%CaBr2-0.02%Surfactant,24703.030427755642
+51,Graded polynomial ridge,950,Air-75%CaBr2-0.02%Surfactant,-1128.7996792567762
+51,Graded polynomial ridge,1056,Air-75%CaBr2-0.02%Surfactant,3330.334303760693
+51,Graded polynomial ridge,1145,Air-75%CaBr2-0.02%Surfactant,22911.73558128165
+51,Graded polynomial ridge,1132,Air-75%CaBr2-0.02%Surfactant,16175.437915442744
+51,Graded polynomial ridge,1142,Air-75%CaBr2-0.02%Surfactant,13881.621281008333
+51,Graded polynomial ridge,1041,Air-75%CaBr2-0.02%Surfactant,675.4622397323827
+51,Graded polynomial ridge,1136,Air-75%CaBr2-0.02%Surfactant,25058.878685753396
+51,Graded polynomial ridge,1071,Air-75%CaBr2-0.02%Surfactant,5365.020916998695
+51,Graded polynomial ridge,1098,Air-75%CaBr2-0.02%Surfactant,12456.427907288138
+51,Graded polynomial ridge,1140,Air-75%CaBr2-0.02%Surfactant,30977.812803668854
+51,Graded polynomial ridge,1062,Air-75%CaBr2-0.02%Surfactant,5240.3560613885775
+51,Graded polynomial ridge,971,Air-75%CaBr2-0.02%Surfactant,677.3213780533142
+51,Graded polynomial ridge,1151,Air-75%CaBr2-0.02%Surfactant,36721.18819111504
+51,Graded polynomial ridge,985,Air-75%CaBr2-0.02%Surfactant,537.0402894607951
+51,Graded polynomial ridge,1095,Air-75%CaBr2-0.02%Surfactant,8872.66180137108
+51,Graded polynomial ridge,1043,Air-75%CaBr2-0.02%Surfactant,2926.9761723989313
+51,Graded polynomial ridge,1061,Air-75%CaBr2-0.02%Surfactant,5632.978442375241
+51,Graded polynomial ridge,1163,Air-75%CaBr2-0.02%Surfactant,44600.09572136751
+51,Graded polynomial ridge,1000,Air-75%CaBr2-0.02%Surfactant,485.18293495367993
+51,Graded polynomial ridge,1122,Air-75%CaBr2-0.02%Surfactant,17255.106888695744
+51,Graded polynomial ridge,1124,Air-75%CaBr2-0.02%Surfactant,20481.332042847305
+51,Graded polynomial ridge,1165,Air-75%CaBr2-0.02%Surfactant,24022.7102665452
+51,Graded polynomial ridge,939,Air-75%CaBr2-0.02%Surfactant,55.55245154299442
+51,Graded polynomial ridge,1052,Air-75%CaBr2-0.02%Surfactant,3113.202261415836
+51,Graded polynomial ridge,188,Air-Water,12736.731117419153
+51,Graded polynomial ridge,195,Air-Water,9052.28915774762
+51,Graded polynomial ridge,75,Air-Water,2137.686218213861
+51,Graded polynomial ridge,213,Air-Water,19706.582545047262
+51,Graded polynomial ridge,51,Air-Water,4219.3152302645485
+51,Graded polynomial ridge,105,Air-Water,1870.706750330199
+51,Graded polynomial ridge,111,Air-Water,3365.550982626764
+51,Graded polynomial ridge,17,Air-Water,1628.2786675529371
+51,Graded polynomial ridge,80,Air-Water,2097.668172050992
+51,Graded polynomial ridge,92,Air-Water,1728.9677412548097
+51,Graded polynomial ridge,32,Air-Water,1795.4786627035226
+51,Graded polynomial ridge,64,Air-Water,4348.041905612965
+51,Graded polynomial ridge,26,Air-Water,786.3775541934075
+51,Graded polynomial ridge,189,Air-Water,13245.493060662668
+51,Graded polynomial ridge,91,Air-Water,1272.1850658461792
+51,Graded polynomial ridge,16,Air-Water,1538.9461899009402
+51,Graded polynomial ridge,31,Air-Water,1844.7987753419648
+51,Graded polynomial ridge,30,Air-Water,1822.4476408116163
+51,Graded polynomial ridge,228,Air-Water,14102.884509276684
+51,Graded polynomial ridge,86,Air-Water,2524.653653271714
+51,Graded polynomial ridge,7,Air-Water,1209.6993834959655
+51,Graded polynomial ridge,65,Air-Water,1060.2127727224254
+51,Graded polynomial ridge,145,Air-Water,4003.298140234045
+51,Graded polynomial ridge,204,Air-Water,17345.788762457345
+51,Graded polynomial ridge,59,Air-Water,2216.402506836602
+51,Graded polynomial ridge,150,Air-Water,5908.601736882382
+51,Graded polynomial ridge,103,Air-Water,4820.861638513202
+51,Graded polynomial ridge,84,Air-Water,2813.4906044509094
+51,Graded polynomial ridge,20,Air-Water,1448.317054808851
+51,Graded polynomial ridge,114,Air-Water,3001.6962689210827
+51,Graded polynomial ridge,110,Air-Water,3373.8219473272643
+51,Graded polynomial ridge,94,Air-Water,2654.2531553596496
+51,Graded polynomial ridge,196,Air-Water,10880.464474180138
+51,Graded polynomial ridge,120,Air-Water,3083.607478257361
+51,Graded polynomial ridge,125,Air-Water,3496.851680678289

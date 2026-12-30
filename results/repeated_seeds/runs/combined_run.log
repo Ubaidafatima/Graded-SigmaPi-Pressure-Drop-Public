@@ -1,0 +1,110 @@
+===== Seed 42 =====
+Data: (1170, 5) negative/zero: 128 3
+{'seed': 42, 'model': 'Graded Sigma-Pi', 'parameters': 36, 'lambda_': 0.0001, 'restart': 1, 'validation_MSE': np.float64(0.0194740012517414), 'iterations': 1216, 'success': True, 'NMSE': np.float64(0.033064303253672565), 'RMSE_Pa': np.float64(2019.858005718537), 'MAE_Pa': np.float64(1491.4560113381485), 'R2': np.float64(0.9376573561623406)}
+{'seed': 42, 'model': 'Wrapped MLP', 'parameters': 36, 'lambda_': 0.0001, 'restart': 1, 'validation_MSE': np.float64(0.009823128031137007), 'iterations': 2000, 'success': False, 'NMSE': np.float64(0.012527565768027979), 'RMSE_Pa': np.float64(1243.2958898926815), 'MAE_Pa': np.float64(918.4868936362249), 'R2': np.float64(0.976379312612847)}
+{'seed': 42, 'model': 'Ordinary MLP', 'parameters': 36, 'lambda_': 0.0, 'restart': 1, 'validation_MSE': np.float64(0.008366614032326454), 'iterations': 2000, 'success': False, 'NMSE': np.float64(0.012524970201244712), 'RMSE_Pa': np.float64(1243.1670849539207), 'MAE_Pa': np.float64(941.9886871129431), 'R2': np.float64(0.9763842065461711)}
+                 sum  count
+model                      
+Graded Sigma-Pi    6      6
+Ordinary MLP       4      6
+Wrapped MLP        2      6
+
+===== Seed 43 =====
+Data: (1170, 5) negative/zero: 128 3
+{'seed': 43, 'model': 'Graded Sigma-Pi', 'parameters': 36, 'lambda_': 0.0001, 'restart': 0, 'validation_MSE': np.float64(0.029574475920801098), 'iterations': 1033, 'success': True, 'NMSE': np.float64(0.0369351449792162), 'RMSE_Pa': np.float64(2037.8422076931902), 'MAE_Pa': np.float64(1415.765827119152), 'R2': np.float64(0.9360176491178709)}
+{'seed': 43, 'model': 'Wrapped MLP', 'parameters': 36, 'lambda_': 0.0001, 'restart': 0, 'validation_MSE': np.float64(0.016717030789165706), 'iterations': 2000, 'success': False, 'NMSE': np.float64(0.013725332465688711), 'RMSE_Pa': np.float64(1242.2588104988367), 'MAE_Pa': np.float64(867.944519734646), 'R2': np.float64(0.9762237554966215)}
+{'seed': 43, 'model': 'Ordinary MLP', 'parameters': 36, 'lambda_': 0.0, 'restart': 1, 'validation_MSE': np.float64(0.00985023982598102), 'iterations': 2000, 'success': False, 'NMSE': np.float64(0.011146054198150106), 'RMSE_Pa': np.float64(1119.4668156087255), 'MAE_Pa': np.float64(824.9543095685638), 'R2': np.float64(0.9806918112529797)}
+                 sum  count
+model                      
+Graded Sigma-Pi    6      6
+Ordinary MLP       4      6
+Wrapped MLP        2      6
+
+===== Seed 44 =====
+Data: (1170, 5) negative/zero: 128 3
+{'seed': 44, 'model': 'Graded Sigma-Pi', 'parameters': 36, 'lambda_': 0.0, 'restart': 0, 'validation_MSE': np.float64(0.025414005837926378), 'iterations': 617, 'success': True, 'NMSE': np.float64(0.029813716574347175), 'RMSE_Pa': np.float64(1814.9482972285584), 'MAE_Pa': np.float64(1353.122802096851), 'R2': np.float64(0.9515612409755908)}
+{'seed': 44, 'model': 'Wrapped MLP', 'parameters': 36, 'lambda_': 0.0001, 'restart': 1, 'validation_MSE': np.float64(0.011042900825887287), 'iterations': 2000, 'success': False, 'NMSE': np.float64(0.011042431680876161), 'RMSE_Pa': np.float64(1104.558085148863), 'MAE_Pa': np.float64(793.3846157219608), 'R2': np.float64(0.982059208019248)}
+{'seed': 44, 'model': 'Ordinary MLP', 'parameters': 36, 'lambda_': 0.0, 'restart': 0, 'validation_MSE': np.float64(0.013282594252216031), 'iterations': 2000, 'success': False, 'NMSE': np.float64(0.014299670195451607), 'RMSE_Pa': np.float64(1256.9534925256858), 'MAE_Pa': np.float64(981.3211384590609), 'R2': np.float64(0.9767671274059808)}
+                 sum  count
+model                      
+Graded Sigma-Pi    5      6
+Ordinary MLP       2      6
+Wrapped MLP        2      6
+
+===== Seed 45 =====
+Data: (1170, 5) negative/zero: 128 3
+{'seed': 45, 'model': 'Graded Sigma-Pi', 'parameters': 36, 'lambda_': 0.0, 'restart': 0, 'validation_MSE': np.float64(0.03238616318145966), 'iterations': 531, 'success': True, 'NMSE': np.float64(0.02930429695499675), 'RMSE_Pa': np.float64(1673.0346229270322), 'MAE_Pa': np.float64(1259.5563763042308), 'R2': np.float64(0.9504082401996133)}
+{'seed': 45, 'model': 'Wrapped MLP', 'parameters': 36, 'lambda_': 0.0001, 'restart': 0, 'validation_MSE': np.float64(0.013640443589868444), 'iterations': 2000, 'success': False, 'NMSE': np.float64(0.01243551827569571), 'RMSE_Pa': np.float64(1089.8612722534156), 'MAE_Pa': np.float64(777.941526648236), 'R2': np.float64(0.9789553308080143)}
+{'seed': 45, 'model': 'Ordinary MLP', 'parameters': 36, 'lambda_': 0.0, 'restart': 1, 'validation_MSE': np.float64(0.00991117242538153), 'iterations': 2000, 'success': False, 'NMSE': np.float64(0.009616844845600525), 'RMSE_Pa': np.float64(958.4193648023146), 'MAE_Pa': np.float64(714.973170632804), 'R2': np.float64(0.9837253812861295)}
+                 sum  count
+model                      
+Graded Sigma-Pi    6      6
+Ordinary MLP       4      6
+Wrapped MLP        2      6
+
+===== Seed 46 =====
+Data: (1170, 5) negative/zero: 128 3
+{'seed': 46, 'model': 'Graded Sigma-Pi', 'parameters': 36, 'lambda_': 0.0, 'restart': 1, 'validation_MSE': np.float64(0.026405735298628923), 'iterations': 318, 'success': True, 'NMSE': np.float64(0.027876094961555208), 'RMSE_Pa': np.float64(1977.173403322137), 'MAE_Pa': np.float64(1389.3704488765345), 'R2': np.float64(0.9504228621592336)}
+{'seed': 46, 'model': 'Wrapped MLP', 'parameters': 36, 'lambda_': 0.0001, 'restart': 1, 'validation_MSE': np.float64(0.01354007477626353), 'iterations': 2000, 'success': False, 'NMSE': np.float64(0.010256622977998755), 'RMSE_Pa': np.float64(1199.3087104337574), 'MAE_Pa': np.float64(821.1870587648922), 'R2': np.float64(0.9817587789156875)}
+{'seed': 46, 'model': 'Ordinary MLP', 'parameters': 36, 'lambda_': 0.0001, 'restart': 0, 'validation_MSE': np.float64(0.009917403216229014), 'iterations': 1446, 'success': True, 'NMSE': np.float64(0.009949900340693364), 'RMSE_Pa': np.float64(1181.2400342263097), 'MAE_Pa': np.float64(870.510021226282), 'R2': np.float64(0.982304279657077)}
+                 sum  count
+model                      
+Graded Sigma-Pi    6      6
+Ordinary MLP       4      6
+Wrapped MLP        2      6
+
+===== Seed 47 =====
+Data: (1170, 5) negative/zero: 128 3
+{'seed': 47, 'model': 'Graded Sigma-Pi', 'parameters': 36, 'lambda_': 0.0, 'restart': 0, 'validation_MSE': np.float64(0.03862734700128633), 'iterations': 313, 'success': True, 'NMSE': np.float64(0.024516474682690505), 'RMSE_Pa': np.float64(1765.8763557348539), 'MAE_Pa': np.float64(1221.6284443671), 'R2': np.float64(0.9553787508044215)}
+{'seed': 47, 'model': 'Wrapped MLP', 'parameters': 36, 'lambda_': 0.0, 'restart': 1, 'validation_MSE': np.float64(0.011186326707403523), 'iterations': 2000, 'success': False, 'NMSE': np.float64(0.014938968192948399), 'RMSE_Pa': np.float64(1378.4517914942835), 'MAE_Pa': np.float64(974.0908400686214), 'R2': np.float64(0.9728103069021986)}
+{'seed': 47, 'model': 'Ordinary MLP', 'parameters': 36, 'lambda_': 0.0, 'restart': 1, 'validation_MSE': np.float64(0.010276214282320863), 'iterations': 2000, 'success': False, 'NMSE': np.float64(0.011872479111629685), 'RMSE_Pa': np.float64(1228.858811536939), 'MAE_Pa': np.float64(914.3337831793635), 'R2': np.float64(0.9783914752889263)}
+                 sum  count
+model                      
+Graded Sigma-Pi    6      6
+Ordinary MLP       4      6
+Wrapped MLP        2      6
+
+===== Seed 48 =====
+Data: (1170, 5) negative/zero: 128 3
+{'seed': 48, 'model': 'Graded Sigma-Pi', 'parameters': 36, 'lambda_': 0.0, 'restart': 1, 'validation_MSE': np.float64(0.03190064504744677), 'iterations': 391, 'success': True, 'NMSE': np.float64(0.0299291922856107), 'RMSE_Pa': np.float64(1929.8637771407239), 'MAE_Pa': np.float64(1387.443870482667), 'R2': np.float64(0.9522899833900589)}
+{'seed': 48, 'model': 'Wrapped MLP', 'parameters': 36, 'lambda_': 0.0001, 'restart': 0, 'validation_MSE': np.float64(0.016455364180870912), 'iterations': 2000, 'success': False, 'NMSE': np.float64(0.01424061689174773), 'RMSE_Pa': np.float64(1331.2007630933701), 'MAE_Pa': np.float64(928.4639637858886), 'R2': np.float64(0.9772990843869935)}
+{'seed': 48, 'model': 'Ordinary MLP', 'parameters': 36, 'lambda_': 0.0, 'restart': 0, 'validation_MSE': np.float64(0.01235384583307072), 'iterations': 2000, 'success': False, 'NMSE': np.float64(0.011609771557566281), 'RMSE_Pa': np.float64(1201.962708220668), 'MAE_Pa': np.float64(914.2791660867695), 'R2': np.float64(0.9814929053693369)}
+                 sum  count
+model                      
+Graded Sigma-Pi    6      6
+Ordinary MLP       3      6
+Wrapped MLP        2      6
+
+===== Seed 49 =====
+Data: (1170, 5) negative/zero: 128 3
+{'seed': 49, 'model': 'Graded Sigma-Pi', 'parameters': 36, 'lambda_': 0.0001, 'restart': 0, 'validation_MSE': np.float64(0.048375515170216925), 'iterations': 1061, 'success': True, 'NMSE': np.float64(0.034961898821777915), 'RMSE_Pa': np.float64(2042.0305950514894), 'MAE_Pa': np.float64(1374.0519986486236), 'R2': np.float64(0.9415266104926786)}
+{'seed': 49, 'model': 'Wrapped MLP', 'parameters': 36, 'lambda_': 0.0, 'restart': 0, 'validation_MSE': np.float64(0.0182352840591151), 'iterations': 2000, 'success': False, 'NMSE': np.float64(0.01298932867100051), 'RMSE_Pa': np.float64(1244.6810909383626), 'MAE_Pa': np.float64(906.9899702587846), 'R2': np.float64(0.978275491308701)}
+{'seed': 49, 'model': 'Ordinary MLP', 'parameters': 36, 'lambda_': 0.0001, 'restart': 1, 'validation_MSE': np.float64(0.016685802344158285), 'iterations': 1487, 'success': True, 'NMSE': np.float64(0.014794434648837666), 'RMSE_Pa': np.float64(1328.3542994178663), 'MAE_Pa': np.float64(955.1220701289762), 'R2': np.float64(0.9752564715042527)}
+                 sum  count
+model                      
+Graded Sigma-Pi    6      6
+Ordinary MLP       4      6
+Wrapped MLP        2      6
+
+===== Seed 50 =====
+Data: (1170, 5) negative/zero: 128 3
+{'seed': 50, 'model': 'Graded Sigma-Pi', 'parameters': 36, 'lambda_': 0.0001, 'restart': 0, 'validation_MSE': np.float64(0.03263055944306356), 'iterations': 1016, 'success': True, 'NMSE': np.float64(0.030587478234903775), 'RMSE_Pa': np.float64(1887.3068198464666), 'MAE_Pa': np.float64(1312.3139010992988), 'R2': np.float64(0.9460459385430795)}
+{'seed': 50, 'model': 'Wrapped MLP', 'parameters': 36, 'lambda_': 0.0, 'restart': 1, 'validation_MSE': np.float64(0.012107324240039553), 'iterations': 2000, 'success': False, 'NMSE': np.float64(0.01081348255675563), 'RMSE_Pa': np.float64(1122.1565908694722), 'MAE_Pa': np.float64(857.1022812855763), 'R2': np.float64(0.9809258122572272)}
+{'seed': 50, 'model': 'Ordinary MLP', 'parameters': 36, 'lambda_': 0.0001, 'restart': 0, 'validation_MSE': np.float64(0.00847049237666962), 'iterations': 1448, 'success': True, 'NMSE': np.float64(0.011594030743515973), 'RMSE_Pa': np.float64(1161.9512203411964), 'MAE_Pa': np.float64(864.9750449496544), 'R2': np.float64(0.9795489826763402)}
+                 sum  count
+model                      
+Graded Sigma-Pi    5      6
+Ordinary MLP       4      6
+Wrapped MLP        2      6
+
+===== Seed 51 =====
+Data: (1170, 5) negative/zero: 128 3
+{'seed': 51, 'model': 'Graded Sigma-Pi', 'parameters': 36, 'lambda_': 0.0, 'restart': 1, 'validation_MSE': np.float64(0.03407214519904997), 'iterations': 2000, 'success': False, 'NMSE': np.float64(0.029156014724548165), 'RMSE_Pa': np.float64(1782.787717857908), 'MAE_Pa': np.float64(1274.6013226576433), 'R2': np.float64(0.9517280594999085)}
+{'seed': 51, 'model': 'Wrapped MLP', 'parameters': 36, 'lambda_': 0.0001, 'restart': 1, 'validation_MSE': np.float64(0.012587794242168583), 'iterations': 2000, 'success': False, 'NMSE': np.float64(0.014985988510552443), 'RMSE_Pa': np.float64(1278.1394824309673), 'MAE_Pa': np.float64(887.0312005519943), 'R2': np.float64(0.9751885587742084)}
+{'seed': 51, 'model': 'Ordinary MLP', 'parameters': 36, 'lambda_': 0.0001, 'restart': 1, 'validation_MSE': np.float64(0.008945794898141872), 'iterations': 1239, 'success': True, 'NMSE': np.float64(0.011789282685867186), 'RMSE_Pa': np.float64(1133.6506561144386), 'MAE_Pa': np.float64(807.1732056345312), 'R2': np.float64(0.980481161169404)}
+                 sum  count
+model                      
+Graded Sigma-Pi    5      6
+Ordinary MLP       4      6
+Wrapped MLP        2      6
+

@@ -1,0 +1,53 @@
+inner 40 / 720
+inner 80 / 720
+inner 120 / 720
+inner 160 / 720
+inner 200 / 720
+inner 240 / 720
+inner 280 / 720
+inner 320 / 720
+inner 360 / 720
+inner 400 / 720
+inner 440 / 720
+inner 480 / 720
+inner 520 / 720
+inner 560 / 720
+inner 600 / 720
+inner 640 / 720
+inner 680 / 720
+inner 720 / 720
+baseline checkpoint max abs NMSE difference 1.8189894035458565e-12
+outer 1 / 20
+outer 2 / 20
+outer 3 / 20
+outer 4 / 20
+outer 5 / 20
+outer 6 / 20
+outer 7 / 20
+outer 8 / 20
+outer 9 / 20
+outer 10 / 20
+outer 11 / 20
+outer 12 / 20
+outer 13 / 20
+outer 14 / 20
+outer 15 / 20
+outer 16 / 20
+outer 17 / 20
+outer 18 / 20
+outer 19 / 20
+outer 20 / 20
+                               mean       std
+cap  pool model                              
+2000 2    Graded Sigma-Pi  0.063386  0.018326
+          Ordinary MLP     0.110144  0.067837
+          Wrapped MLP      0.110686  0.116269
+     4    Graded Sigma-Pi  0.063386  0.018326
+          Ordinary MLP     0.110008  0.067551
+          Wrapped MLP      0.110686  0.116269
+4000 2    Graded Sigma-Pi  0.063386  0.018326
+          Ordinary MLP     0.110144  0.067837
+          Wrapped MLP      0.101637  0.111049
+     4    Graded Sigma-Pi  0.063386  0.018326
+          Ordinary MLP     0.110143  0.067838
+          Wrapped MLP      0.101637  0.111049

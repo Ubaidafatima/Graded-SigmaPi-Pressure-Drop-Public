@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the software release and its companion manuscript."
+title: "Dimensionally Graded Sigma–Pi Learning for Experimental Pressure Drop Prediction"
+type: software
+authors:
+  - family-names: "Fatima"
+    given-names: "Ubaida"
+    affiliation: "NED University of Engineering & Technology, Karachi, Pakistan"
+  - family-names: "Shaska"
+    given-names: "Tanush"
+    affiliation: "Oakland University, Rochester, Michigan, USA"
+keywords:
+  - graded neural networks
+  - Sigma–Pi layers
+  - pressure-drop prediction
+  - cross-system generalization
+  - reproducibility
