@@ -2,7 +2,7 @@
 
 Experimental companion to *Graded Sigma–Pi Layers: Optimal Width and Sharp Quadratic Approximation* (Ubaida Fatima and Tanush Shaska), Section 9.9.
 
-**Scope:** public-release preparation for the measured-data experiments in Section 9.9. This package is separate from the private co-author archive; it does not contain the manuscript or the synthetic algebraic experiments. Publication and a software license require author approval. No open-source license has yet been applied.
+**Scope:** This repository provides the reproducible experimental companion for the measured-data experiments in Section 9.9. The original research software is released under the MIT License. The original third-party dataset, manuscript and synthetic algebraic experiments are not included.
 
 ## Objective
 
@@ -103,4 +103,6 @@ To run a single stage, choose `--stage within`, `--stage cross` or `--stage sens
 
 ### Files and research use
 
-The raw source workbook and row-level observed pressure values are not included. Obtain the workbook separately from the cited article's supplementary material. Archived model outputs, aggregate metrics, fitted parameters, and experimental partition identifiers are retained. Any local reruns may create files containing source targets: keep them local unless the applicable redistribution rights are confirmed. The manuscript and source dataset are not covered by any software license. Agree on the software license and confirm author/institutional rights before publishing this preparation package. Citation metadata is provided in `CITATION.cff`; add the archival DOI after a release is published.
+The raw source workbook and row-level observed pressure values are not included. Obtain the workbook separately from the cited article's supplementary material. Archived model outputs, aggregate metrics, fitted parameters, and experimental partition identifiers are retained. Local reruns may generate files containing source targets; these should not be redistributed unless the applicable permissions have been confirmed.
+
+The original research software is released under the MIT License. This license does not extend to the third-party dataset or the companion manuscript. Citation metadata is provided in `CITATION.cff`. The archival DOI will be added following the Zenodo release.
