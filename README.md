@@ -1,5 +1,14 @@
 # Dimensionally Graded Sigma–Pi Learning for Experimental Pressure Drop Prediction
 
+## Associated Preprint
+
+**Graded Sigma-Pi Layers: Optimal Width and Sharp Quadratic Approximation**
+
+Ubaida Fatima and Tanush Shaska (2026).
+
+- [arXiv:2612.48013](https://arxiv.org/abs/2612.48013)
+- [Software archive (Zenodo), v1.0.0](https://doi.org/10.5281/zenodo.25782770)
+
 Experimental companion to *Graded Sigma–Pi Layers: Optimal Width and Sharp Quadratic Approximation* (Ubaida Fatima and Tanush Shaska), Section 9.9.
 
 **Scope:** This repository provides the reproducible experimental companion for the measured-data experiments in Section 9.9. The original research software is released under the MIT License. The original third-party dataset, manuscript and synthetic algebraic experiments are not included.
